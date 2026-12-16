@@ -1,0 +1,6520 @@
+{
+  "primary": "Pair with1percentretuningoverhead minus nominal-single proxy-outage fraction,\u00b15mm,service target25percent of nominal best rate bound. Fixed model census, not measured goodput.",
+  "scenario_count": 104,
+  "evaluation_points": 26624,
+  "measurement_replay": {
+    "retained": 497,
+    "all_points": 501,
+    "loglog_slope_on_original_mask": -1.9881490501460604,
+    "released_comparison": {
+      "range_max_abs_difference_mm": 0.0,
+      "matched_dBm_per_Hz_max_abs_difference": 0.0,
+      "lna_dBm_per_Hz_max_abs_difference": 0.0
+    }
+  },
+  "radii": {
+    "0.001": {
+      "policies": {
+        "nominal": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 1121.3152372809518
+        },
+        "robust_single": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 1086.200011497634
+        },
+        "pair_0pct": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 642.6056427192239
+        },
+        "pair_1pct": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 636.1795862920317
+        },
+        "pair_5pct": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 610.4753605832626
+        },
+        "fixed_center": {
+          "points": 13312,
+          "outages": 4879,
+          "outage_fraction": 0.3665114182692308,
+          "mean_rate_bound_bps": 527.2759438678305
+        },
+        "adaptive_oracle": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 1193.1233350679531
+        }
+      },
+      "pair_1pct_comparisons": {
+        "nominal": {
+          "candidate_minus_baseline_outage_fraction": 0.0,
+          "fixes": 0,
+          "regressions": 0,
+          "ties": 13312
+        },
+        "robust_single": {
+          "candidate_minus_baseline_outage_fraction": 0.0,
+          "fixes": 0,
+          "regressions": 0,
+          "ties": 13312
+        },
+        "fixed_center": {
+          "candidate_minus_baseline_outage_fraction": -0.3665114182692308,
+          "fixes": 4879,
+          "regressions": 0,
+          "ties": 8433
+        },
+        "adaptive_oracle": {
+          "candidate_minus_baseline_outage_fraction": 0.0,
+          "fixes": 0,
+          "regressions": 0,
+          "ties": 13312
+        }
+      }
+    },
+    "0.005": {
+      "policies": {
+        "nominal": {
+          "points": 13312,
+          "outages": 6106,
+          "outage_fraction": 0.4586838942307692,
+          "mean_rate_bound_bps": 488.8692901754906
+        },
+        "robust_single": {
+          "points": 13312,
+          "outages": 6194,
+          "outage_fraction": 0.46529447115384615,
+          "mean_rate_bound_bps": 468.3747811725552
+        },
+        "pair_0pct": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 590.3737211518933
+        },
+        "pair_1pct": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 584.4699839403745
+        },
+        "pair_5pct": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 560.8550350942986
+        },
+        "fixed_center": {
+          "points": 13312,
+          "outages": 4771,
+          "outage_fraction": 0.3583984375,
+          "mean_rate_bound_bps": 526.3370628466203
+        },
+        "adaptive_oracle": {
+          "points": 13312,
+          "outages": 0,
+          "outage_fraction": 0.0,
+          "mean_rate_bound_bps": 1194.420633290723
+        }
+      },
+      "pair_1pct_comparisons": {
+        "nominal": {
+          "candidate_minus_baseline_outage_fraction": -0.4586838942307692,
+          "fixes": 6106,
+          "regressions": 0,
+          "ties": 7206
+        },
+        "robust_single": {
+          "candidate_minus_baseline_outage_fraction": -0.46529447115384615,
+          "fixes": 6194,
+          "regressions": 0,
+          "ties": 7118
+        },
+        "fixed_center": {
+          "candidate_minus_baseline_outage_fraction": -0.3583984375,
+          "fixes": 4771,
+          "regressions": 0,
+          "ties": 8541
+        },
+        "adaptive_oracle": {
+          "candidate_minus_baseline_outage_fraction": 0.0,
+          "fixes": 0,
+          "regressions": 0,
+          "ties": 13312
+        }
+      }
+    }
+  },
+  "nominal_tradeoff": {
+    "pair_1pct_mean_fraction_of_nominal_best": 0.5401753306092173,
+    "minimum_fraction": 0.49546713221325717,
+    "maximum_fraction": 0.665303478319985
+  },
+  "per_scenario": [
+    {
+      "id": "r00-p0",
+      "nominal_range_m": 0.3,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 7,
+        "robust_single": 16,
+        "robust_pair": [
+          0,
+          13
+        ],
+        "planning_pair_minimum": 2903.0921941245338,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1490.7698419135438,
+      "pair_nominal_rate_ratio": 0.5516722379573221,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 5675.198421874438,
+            "robust_single": 5209.038036640612,
+            "pair_0pct": 3297.7641981063143,
+            "pair_1pct": 3264.786556125251,
+            "pair_5pct": 3132.875988200998,
+            "fixed_center": 5209.038036640612,
+            "adaptive_oracle": 6127.863884221736
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 49,
+            "robust_single": 53,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 53,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2780.781085330833,
+            "robust_single": 2397.850895481604,
+            "pair_0pct": 3031.4069589758196,
+            "pair_1pct": 3001.0928893860614,
+            "pair_5pct": 2879.836611027028,
+            "fixed_center": 2397.850895481604,
+            "adaptive_oracle": 6217.178169415727
+          }
+        }
+      ]
+    },
+    {
+      "id": "r00-p1",
+      "nominal_range_m": 0.3,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          1,
+          5
+        ],
+        "planning_pair_minimum": 3098.3176779545197,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1590.796359622515,
+      "pair_nominal_rate_ratio": 0.5478710068308145,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 6007.794136227616,
+            "robust_single": 6007.794136227616,
+            "pair_0pct": 3483.997254019974,
+            "pair_1pct": 3449.1572814797737,
+            "pair_5pct": 3309.797391318975,
+            "fixed_center": 335.76105825249863,
+            "adaptive_oracle": 6305.310302477714
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 61,
+            "robust_single": 61,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 40,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2627.980136465245,
+            "robust_single": 2627.980136465245,
+            "pair_0pct": 3125.2028491309366,
+            "pair_1pct": 3093.9508206396267,
+            "pair_5pct": 2968.9427066743892,
+            "fixed_center": 3256.7720964494556,
+            "adaptive_oracle": 6229.178222688868
+          }
+        }
+      ]
+    },
+    {
+      "id": "r00-p2",
+      "nominal_range_m": 0.3,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 7,
+        "robust_single": 16,
+        "robust_pair": [
+          0,
+          13
+        ],
+        "planning_pair_minimum": 2903.0921941245265,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1490.7698419135486,
+      "pair_nominal_rate_ratio": 0.5516722379573199,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 5580.285605247419,
+            "robust_single": 5160.491696224266,
+            "pair_0pct": 3299.140009908081,
+            "pair_1pct": 3266.148609809001,
+            "pair_5pct": 3134.183009412677,
+            "fixed_center": 5160.491696224266,
+            "adaptive_oracle": 6162.794955657211
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 65,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 64,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2350.571606053612,
+            "robust_single": 2144.1253856514,
+            "pair_0pct": 3030.792734389775,
+            "pair_1pct": 3000.4848070458775,
+            "pair_5pct": 2879.253097670286,
+            "fixed_center": 2144.1253856514,
+            "adaptive_oracle": 6292.3959512107285
+          }
+        }
+      ]
+    },
+    {
+      "id": "r00-p3",
+      "nominal_range_m": 0.3,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          1,
+          5
+        ],
+        "planning_pair_minimum": 3098.3176779544983,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1590.7963596225125,
+      "pair_nominal_rate_ratio": 0.5478710068308147,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 5949.610832625514,
+            "robust_single": 5949.610832625514,
+            "pair_0pct": 3477.6070720373727,
+            "pair_1pct": 3442.8310013169985,
+            "pair_5pct": 3303.7267184355037,
+            "fixed_center": 383.93606752900735,
+            "adaptive_oracle": 6311.468770991847
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 35,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2648.976803606837,
+            "robust_single": 2648.976803606837,
+            "pair_0pct": 3135.6380514178954,
+            "pair_1pct": 3104.281670903717,
+            "pair_5pct": 2978.8561488470004,
+            "fixed_center": 3227.106444473038,
+            "adaptive_oracle": 6256.425949009873
+          }
+        }
+      ]
+    },
+    {
+      "id": "r01-p0",
+      "nominal_range_m": 0.32,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          4
+        ],
+        "planning_pair_minimum": 2408.074527400506,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1221.144810427946,
+      "pair_nominal_rate_ratio": 0.5109528439763804,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 4581.623029007974,
+            "robust_single": 4581.623029007974,
+            "pair_0pct": 2517.065581203841,
+            "pair_1pct": 2491.894925391802,
+            "pair_5pct": 2391.212302143649,
+            "fixed_center": 3778.7026013050863,
+            "adaptive_oracle": 4922.621081112993
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 62,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1971.0998503914125,
+            "robust_single": 1971.0998503914125,
+            "pair_0pct": 2453.0942708027897,
+            "pair_1pct": 2428.563328094762,
+            "pair_5pct": 2330.43955726265,
+            "fixed_center": 1669.1240367541309,
+            "adaptive_oracle": 4777.022570606598
+          }
+        }
+      ]
+    },
+    {
+      "id": "r01-p1",
+      "nominal_range_m": 0.32,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          2,
+          6
+        ],
+        "planning_pair_minimum": 2397.3709252803233,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1164.6630564002407,
+      "pair_nominal_rate_ratio": 0.5123016777331448,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 113,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 4390.897013407094,
+            "robust_single": 4390.897013407094,
+            "pair_0pct": 2409.360902539184,
+            "pair_1pct": 2385.2672935137916,
+            "pair_5pct": 2288.8928574122247,
+            "fixed_center": 428.8025991206664,
+            "adaptive_oracle": 4717.135129951344
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 54,
+            "robust_single": 54,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 36,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2057.792005967627,
+            "robust_single": 2057.792005967627,
+            "pair_0pct": 2411.1114817359858,
+            "pair_1pct": 2387.0003669186262,
+            "pair_5pct": 2290.5559076491863,
+            "fixed_center": 2421.3176879211333,
+            "adaptive_oracle": 4823.0472075474645
+          }
+        }
+      ]
+    },
+    {
+      "id": "r01-p2",
+      "nominal_range_m": 0.32,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          4
+        ],
+        "planning_pair_minimum": 2408.0745274005058,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1221.1448104279505,
+      "pair_nominal_rate_ratio": 0.5109528439763784,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 4611.849263182157,
+            "robust_single": 4611.849263182157,
+            "pair_0pct": 2514.7515084298375,
+            "pair_1pct": 2489.6039933455395,
+            "pair_5pct": 2389.0139330083457,
+            "fixed_center": 3812.3701140710746,
+            "adaptive_oracle": 4924.278614344257
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 65,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1877.4159519212303,
+            "robust_single": 1877.4159519212303,
+            "pair_0pct": 2442.459356662553,
+            "pair_1pct": 2418.0347630959272,
+            "pair_5pct": 2320.3363888294252,
+            "fixed_center": 1587.004521203149,
+            "adaptive_oracle": 4752.166723231378
+          }
+        }
+      ]
+    },
+    {
+      "id": "r01-p3",
+      "nominal_range_m": 0.32,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          2,
+          6
+        ],
+        "planning_pair_minimum": 2397.3709252803233,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 1164.6630564002332,
+      "pair_nominal_rate_ratio": 0.5123016777331478,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 109,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 4343.58302370093,
+            "robust_single": 4343.58302370093,
+            "pair_0pct": 2409.08787991668,
+            "pair_1pct": 2384.9970011175133,
+            "pair_5pct": 2288.633485920846,
+            "fixed_center": 473.6758201630074,
+            "adaptive_oracle": 4726.7216583714235
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 29,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1815.375215297529,
+            "robust_single": 1815.375215297529,
+            "pair_0pct": 2415.3776035345577,
+            "pair_1pct": 2391.2238274992123,
+            "pair_5pct": 2294.60872335783,
+            "fixed_center": 2613.67735707326,
+            "adaptive_oracle": 4829.661029136834
+          }
+        }
+      ]
+    },
+    {
+      "id": "r02-p0",
+      "nominal_range_m": 0.33999999999999997,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          3,
+          7
+        ],
+        "planning_pair_minimum": 1821.057743348324,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 951.3381988156825,
+      "pair_nominal_rate_ratio": 0.522482172115855,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 3588.5472400834365,
+            "robust_single": 3588.5472400834365,
+            "pair_0pct": 1990.361873719126,
+            "pair_1pct": 1970.4582549819347,
+            "pair_5pct": 1890.8437800331699,
+            "fixed_center": 2596.5910725912136,
+            "adaptive_oracle": 3766.7110378471734
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 61,
+            "robust_single": 61,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1553.4779840826784,
+            "robust_single": 1553.4779840826784,
+            "pair_0pct": 1811.669211498012,
+            "pair_1pct": 1793.5525193830317,
+            "pair_5pct": 1721.0857509231114,
+            "fixed_center": 1256.4974244594391,
+            "adaptive_oracle": 3684.1267078369556
+          }
+        }
+      ]
+    },
+    {
+      "id": "r02-p1",
+      "nominal_range_m": 0.33999999999999997,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 13,
+        "robust_pair": [
+          0,
+          4
+        ],
+        "planning_pair_minimum": 1767.0973181852057,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 894.3311271111639,
+      "pair_nominal_rate_ratio": 0.5734553434847565,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 82,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 3359.0501604285055,
+            "robust_single": 3144.8434366361685,
+            "pair_0pct": 2052.0084882269525,
+            "pair_1pct": 2031.4884033446829,
+            "pair_5pct": 1949.408063815605,
+            "fixed_center": 685.7944823368489,
+            "adaptive_oracle": 3612.1489781673354
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 52,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 40,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1481.8878059341178,
+            "robust_single": 1413.179416039648,
+            "pair_0pct": 1879.0623487399955,
+            "pair_1pct": 1860.2717252525954,
+            "pair_5pct": 1785.1092313029956,
+            "fixed_center": 1765.0674964771981,
+            "adaptive_oracle": 3733.4935346794464
+          }
+        }
+      ]
+    },
+    {
+      "id": "r02-p2",
+      "nominal_range_m": 0.33999999999999997,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          3,
+          7
+        ],
+        "planning_pair_minimum": 1821.0577433483204,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 951.3381988156813,
+      "pair_nominal_rate_ratio": 0.5224821721158559,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 3517.812446797567,
+            "robust_single": 3517.812446797567,
+            "pair_0pct": 1987.6627213566671,
+            "pair_1pct": 1967.7860941431004,
+            "pair_5pct": 1888.2795852888335,
+            "fixed_center": 2633.0482371368207,
+            "adaptive_oracle": 3776.8392018277027
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1402.8470224439775,
+            "robust_single": 1402.8470224439775,
+            "pair_0pct": 1799.7019899968905,
+            "pair_1pct": 1781.7049700969217,
+            "pair_5pct": 1709.7168904970463,
+            "fixed_center": 1406.9721874336433,
+            "adaptive_oracle": 3670.4020687683696
+          }
+        }
+      ]
+    },
+    {
+      "id": "r02-p3",
+      "nominal_range_m": 0.33999999999999997,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 13,
+        "robust_pair": [
+          0,
+          4
+        ],
+        "planning_pair_minimum": 1767.0973181852112,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 894.3311271111687,
+      "pair_nominal_rate_ratio": 0.573455343484754,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 78,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 3368.072671378275,
+            "robust_single": 3144.7527763308262,
+            "pair_0pct": 2053.070359259218,
+            "pair_1pct": 2032.539655666626,
+            "pair_5pct": 1950.416841296257,
+            "fixed_center": 697.418720167943,
+            "adaptive_oracle": 3616.872071131407
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 65,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 31,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1389.6909828211046,
+            "robust_single": 1244.14182936948,
+            "pair_0pct": 1872.30685450047,
+            "pair_1pct": 1853.5837859554654,
+            "pair_5pct": 1778.6915117754465,
+            "fixed_center": 1975.598910522735,
+            "adaptive_oracle": 3744.9146107529787
+          }
+        }
+      ]
+    },
+    {
+      "id": "r03-p0",
+      "nominal_range_m": 0.36,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          4,
+          15
+        ],
+        "planning_pair_minimum": 1365.477667340571,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 739.9036337907487,
+      "pair_nominal_rate_ratio": 0.5234178807150841,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 9,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2801.2786957236603,
+            "robust_single": 2801.2786957236603,
+            "pair_0pct": 1547.8652403380124,
+            "pair_1pct": 1532.3865879346322,
+            "pair_5pct": 1470.4719783211115,
+            "fixed_center": 1652.566242606118,
+            "adaptive_oracle": 2918.4391618373547
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 46,
+            "robust_single": 46,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 46,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1345.4203179715241,
+            "robust_single": 1345.4203179715241,
+            "pair_0pct": 1370.10804264646,
+            "pair_1pct": 1356.4069622199956,
+            "pair_5pct": 1301.6026405141372,
+            "fixed_center": 1276.0501049164473,
+            "adaptive_oracle": 2932.0202848399813
+          }
+        }
+      ]
+    },
+    {
+      "id": "r03-p1",
+      "nominal_range_m": 0.36,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 21,
+        "robust_pair": [
+          1,
+          5
+        ],
+        "planning_pair_minimum": 1391.282072237492,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 737.227695268456,
+      "pair_nominal_rate_ratio": 0.5912238966624723,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2777.7684551295997,
+            "robust_single": 2301.759717746154,
+            "pair_0pct": 1730.735061480716,
+            "pair_1pct": 1713.427710865909,
+            "pair_5pct": 1644.19830840668,
+            "fixed_center": 895.6747527411792,
+            "adaptive_oracle": 2927.5431319879926
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 48,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 44,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1326.5492328576217,
+            "robust_single": 1050.3233977620898,
+            "pair_0pct": 1445.7805433619042,
+            "pair_1pct": 1431.3227379282853,
+            "pair_5pct": 1373.4915161938093,
+            "fixed_center": 1295.2475247747643,
+            "adaptive_oracle": 2912.0195614327517
+          }
+        }
+      ]
+    },
+    {
+      "id": "r03-p2",
+      "nominal_range_m": 0.36,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          4,
+          15
+        ],
+        "planning_pair_minimum": 1365.4776673405738,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 739.9036337907495,
+      "pair_nominal_rate_ratio": 0.523417880715084,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 10,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2774.7578330260076,
+            "robust_single": 2774.7578330260076,
+            "pair_0pct": 1545.6866908629422,
+            "pair_1pct": 1530.2298239543131,
+            "pair_5pct": 1468.4023563197954,
+            "fixed_center": 1692.1189159993567,
+            "adaptive_oracle": 2918.3579434626363
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 51,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1114.5411063782226,
+            "robust_single": 1114.5411063782226,
+            "pair_0pct": 1335.9406616920626,
+            "pair_1pct": 1322.5812550751418,
+            "pair_5pct": 1269.1436286074593,
+            "fixed_center": 1193.2501448312607,
+            "adaptive_oracle": 2905.523478222087
+          }
+        }
+      ]
+    },
+    {
+      "id": "r03-p3",
+      "nominal_range_m": 0.36,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 21,
+        "robust_pair": [
+          1,
+          5
+        ],
+        "planning_pair_minimum": 1391.2820722375025,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 737.2276952684615,
+      "pair_nominal_rate_ratio": 0.5912238966624679,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 60,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2745.107845644325,
+            "robust_single": 2274.530046144033,
+            "pair_0pct": 1724.9787078243849,
+            "pair_1pct": 1707.7289207461408,
+            "pair_5pct": 1638.7297724331652,
+            "fixed_center": 895.297691869289,
+            "adaptive_oracle": 2924.375265344831
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 50,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 42,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1297.5213896003988,
+            "robust_single": 1020.7172870228469,
+            "pair_0pct": 1433.1243792477728,
+            "pair_1pct": 1418.7931354552948,
+            "pair_5pct": 1361.4681602853839,
+            "fixed_center": 1378.737658490538,
+            "adaptive_oracle": 2908.1469735954624
+          }
+        }
+      ]
+    },
+    {
+      "id": "r04-p0",
+      "nominal_range_m": 0.38,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 11,
+        "robust_pair": [
+          3,
+          13
+        ],
+        "planning_pair_minimum": 1095.699012949611,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 576.0009553894993,
+      "pair_nominal_rate_ratio": 0.5246327561079663,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 43,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2143.80118980521,
+            "robust_single": 2000.3831725734947,
+            "pair_0pct": 1207.3851236884732,
+            "pair_1pct": 1195.3112724515886,
+            "pair_5pct": 1147.0158675040498,
+            "fixed_center": 963.5134900033624,
+            "adaptive_oracle": 2282.9518802401226
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 72,
+            "robust_single": 70,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 53,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 750.7733162517072,
+            "robust_single": 720.1099761080432,
+            "pair_0pct": 1081.6055583663165,
+            "pair_1pct": 1070.789502782653,
+            "pair_5pct": 1027.5252804480006,
+            "fixed_center": 917.7190805101909,
+            "adaptive_oracle": 2347.5369398490134
+          }
+        }
+      ]
+    },
+    {
+      "id": "r04-p1",
+      "nominal_range_m": 0.38,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 1,
+        "robust_pair": [
+          0,
+          10
+        ],
+        "planning_pair_minimum": 1123.4109303218472,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 601.2945485927727,
+      "pair_nominal_rate_ratio": 0.5210162270917543,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 34,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2237.389321395278,
+            "robust_single": 2237.389321395278,
+            "pair_0pct": 1251.6422843386658,
+            "pair_1pct": 1239.1258614952792,
+            "pair_5pct": 1189.0601701217324,
+            "fixed_center": 1047.810975785067,
+            "adaptive_oracle": 2374.9978433128263
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 55,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 45,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 934.0042415418079,
+            "robust_single": 934.0042415418079,
+            "pair_0pct": 1130.4150006316586,
+            "pair_1pct": 1119.1108506253422,
+            "pair_5pct": 1073.8942506000758,
+            "fixed_center": 1038.4400397707718,
+            "adaptive_oracle": 2300.2665912995826
+          }
+        }
+      ]
+    },
+    {
+      "id": "r04-p2",
+      "nominal_range_m": 0.38,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 11,
+        "robust_pair": [
+          3,
+          13
+        ],
+        "planning_pair_minimum": 1095.6990129496137,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 576.0009553895011,
+      "pair_nominal_rate_ratio": 0.5246327561079648,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 39,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2155.6684876587733,
+            "robust_single": 2024.9775391407443,
+            "pair_0pct": 1209.2742931679381,
+            "pair_1pct": 1197.1815502362588,
+            "pair_5pct": 1148.8105785095413,
+            "fixed_center": 905.2038362323382,
+            "adaptive_oracle": 2292.6368779464797
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 52,
+            "robust_single": 54,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 40,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 986.3752565734854,
+            "robust_single": 884.4023377133419,
+            "pair_0pct": 1105.9349006881412,
+            "pair_1pct": 1094.8755516812596,
+            "pair_5pct": 1050.638155653734,
+            "fixed_center": 1160.8946809376907,
+            "adaptive_oracle": 2341.6017119345133
+          }
+        }
+      ]
+    },
+    {
+      "id": "r04-p3",
+      "nominal_range_m": 0.38,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 1,
+        "robust_pair": [
+          0,
+          10
+        ],
+        "planning_pair_minimum": 1123.4109303218502,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 601.294548592774,
+      "pair_nominal_rate_ratio": 0.5210162270917533,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 29,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 2252.63674523109,
+            "robust_single": 2252.63674523109,
+            "pair_0pct": 1253.6406715610503,
+            "pair_1pct": 1241.10426484544,
+            "pair_5pct": 1190.9586379829977,
+            "fixed_center": 1090.17498096657,
+            "adaptive_oracle": 2373.6288935249554
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 45,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 960.6709176841854,
+            "robust_single": 960.6709176841854,
+            "pair_0pct": 1134.395752846226,
+            "pair_1pct": 1123.0517953177641,
+            "pair_5pct": 1077.675965203915,
+            "fixed_center": 1040.3193274602525,
+            "adaptive_oracle": 2313.7928760991354
+          }
+        }
+      ]
+    },
+    {
+      "id": "r05-p0",
+      "nominal_range_m": 0.4,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 5,
+        "robust_single": 5,
+        "robust_pair": [
+          4,
+          7
+        ],
+        "planning_pair_minimum": 879.5914906620926,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 456.61954850637153,
+      "pair_nominal_rate_ratio": 0.5549562484785074,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 72,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1697.8357922802038,
+            "robust_single": 1697.8357922802038,
+            "pair_0pct": 1010.9424054624096,
+            "pair_1pct": 1000.8329814077855,
+            "pair_5pct": 960.3952851892891,
+            "fixed_center": 454.76647352713695,
+            "adaptive_oracle": 1823.5300191633503
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 66,
+            "robust_single": 66,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 43,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 644.2548459078494,
+            "robust_single": 644.2548459078494,
+            "pair_0pct": 895.9172060481419,
+            "pair_1pct": 886.9580339876604,
+            "pair_5pct": 851.1213457457347,
+            "fixed_center": 911.6356262267363,
+            "adaptive_oracle": 1879.927792587091
+          }
+        }
+      ]
+    },
+    {
+      "id": "r05-p1",
+      "nominal_range_m": 0.4,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 898.9541855566415,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 479.89082342211776,
+      "pair_nominal_rate_ratio": 0.5395333032765955,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1808.6523885058696,
+            "robust_single": 1808.6523885058696,
+            "pair_0pct": 1032.6752294274186,
+            "pair_1pct": 1022.3484771331443,
+            "pair_5pct": 981.0414679560477,
+            "fixed_center": 1246.8410902654991,
+            "adaptive_oracle": 1880.4807372286125
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 53,
+            "robust_single": 53,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 55,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 828.502493424255,
+            "robust_single": 828.502493424255,
+            "pair_0pct": 962.4028650534193,
+            "pair_1pct": 952.7788364028851,
+            "pair_5pct": 914.2827218007484,
+            "fixed_center": 711.7845645697735,
+            "adaptive_oracle": 1880.2338932460161
+          }
+        }
+      ]
+    },
+    {
+      "id": "r05-p2",
+      "nominal_range_m": 0.4,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 5,
+        "robust_single": 5,
+        "robust_pair": [
+          4,
+          7
+        ],
+        "planning_pair_minimum": 879.5914906620907,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 456.6195485063729,
+      "pair_nominal_rate_ratio": 0.5549562484785058,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 70,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1706.5488938121996,
+            "robust_single": 1706.5488938121996,
+            "pair_0pct": 1011.9982510061242,
+            "pair_1pct": 1001.878268496063,
+            "pair_5pct": 961.398338455818,
+            "fixed_center": 448.94207046993716,
+            "adaptive_oracle": 1826.7304076616165
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 41,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 820.348468001953,
+            "robust_single": 820.348468001953,
+            "pair_0pct": 913.2225094433367,
+            "pair_1pct": 904.0902843489032,
+            "pair_5pct": 867.5613839711698,
+            "fixed_center": 885.2439965628134,
+            "adaptive_oracle": 1881.2532789258826
+          }
+        }
+      ]
+    },
+    {
+      "id": "r05-p3",
+      "nominal_range_m": 0.4,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 898.954185556639,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 479.89082342211736,
+      "pair_nominal_rate_ratio": 0.5395333032765948,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1787.1869171582912,
+            "robust_single": 1787.1869171582912,
+            "pair_0pct": 1035.198801177616,
+            "pair_1pct": 1024.8468131658399,
+            "pair_5pct": 983.4388611187351,
+            "fixed_center": 1166.549183252282,
+            "adaptive_oracle": 1883.0532229986404
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 49,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 787.1728375741482,
+            "robust_single": 787.1728375741482,
+            "pair_0pct": 946.6348981436971,
+            "pair_1pct": 937.1685491622602,
+            "pair_5pct": 899.3031532365123,
+            "fixed_center": 814.9082544804589,
+            "adaptive_oracle": 1860.4680815985407
+          }
+        }
+      ]
+    },
+    {
+      "id": "r06-p0",
+      "nominal_range_m": 0.42,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 747.202179038124,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 398.3343085916222,
+      "pair_nominal_rate_ratio": 0.49694691371400096,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 105,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1502.207384956798,
+            "robust_single": 1502.207384956798,
+            "pair_0pct": 798.8401622489613,
+            "pair_1pct": 790.8517606264717,
+            "pair_5pct": 758.8981541365132,
+            "fixed_center": 194.5171811461686,
+            "adaptive_oracle": 1541.643004944283
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 36,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 689.0098870830359,
+            "robust_single": 689.0098870830359,
+            "pair_0pct": 781.216211045157,
+            "pair_1pct": 773.4040489347054,
+            "pair_5pct": 742.1554004928992,
+            "fixed_center": 778.8350803958297,
+            "adaptive_oracle": 1517.2389494071285
+          }
+        }
+      ]
+    },
+    {
+      "id": "r06-p1",
+      "nominal_range_m": 0.42,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 760.6444731117876,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 384.16581297185724,
+      "pair_nominal_rate_ratio": 0.49546713221325717,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1434.3631058475535,
+            "robust_single": 1434.3631058475535,
+            "pair_0pct": 771.6521462097323,
+            "pair_1pct": 763.9356247476351,
+            "pair_5pct": 733.0695388992458,
+            "fixed_center": 1095.3103605322385,
+            "adaptive_oracle": 1501.970245798191
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 65,
+            "robust_single": 65,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 56,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 566.1911676124287,
+            "robust_single": 566.1911676124287,
+            "pair_0pct": 785.0076981874515,
+            "pair_1pct": 777.157621205577,
+            "pair_5pct": 745.757313278079,
+            "fixed_center": 536.1819393467681,
+            "adaptive_oracle": 1513.5344352814645
+          }
+        }
+      ]
+    },
+    {
+      "id": "r06-p2",
+      "nominal_range_m": 0.42,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 747.2021790381235,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 398.33430859162235,
+      "pair_nominal_rate_ratio": 0.49694691371400035,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 99,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1478.89930120993,
+            "robust_single": 1478.89930120993,
+            "pair_0pct": 800.7681876573823,
+            "pair_1pct": 792.7605057808086,
+            "pair_5pct": 760.7297782745131,
+            "fixed_center": 184.80460743137718,
+            "adaptive_oracle": 1532.0648978478507
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 73,
+            "robust_single": 73,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 31,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 548.0473840767806,
+            "robust_single": 548.0473840767806,
+            "pair_0pct": 784.2261405477745,
+            "pair_1pct": 776.3838791422967,
+            "pair_5pct": 745.0148335203858,
+            "fixed_center": 816.5565179424193,
+            "adaptive_oracle": 1518.9907046504236
+          }
+        }
+      ]
+    },
+    {
+      "id": "r06-p3",
+      "nominal_range_m": 0.42,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 760.6444731117876,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 384.1658129718563,
+      "pair_nominal_rate_ratio": 0.49546713221325767,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1447.344346814333,
+            "robust_single": 1447.344346814333,
+            "pair_0pct": 769.9053063471843,
+            "pair_1pct": 762.2062532837123,
+            "pair_5pct": 731.4100410298249,
+            "fixed_center": 1150.8329052281429,
+            "adaptive_oracle": 1505.8282249290023
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 50,
+            "robust_single": 50,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 56,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 661.9612319726346,
+            "robust_single": 661.9612319726346,
+            "pair_0pct": 786.1897865966357,
+            "pair_1pct": 778.3278887306694,
+            "pair_5pct": 746.8802972668038,
+            "fixed_center": 597.107418653387,
+            "adaptive_oracle": 1521.1395539153445
+          }
+        }
+      ]
+    },
+    {
+      "id": "r07-p0",
+      "nominal_range_m": 0.44,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 7,
+        "robust_pair": [
+          1,
+          4
+        ],
+        "planning_pair_minimum": 623.9646694909859,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 320.26630335874273,
+      "pair_nominal_rate_ratio": 0.49638754847344546,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1207.0827839319188,
+            "robust_single": 1132.1468415576542,
+            "pair_0pct": 643.0411233973268,
+            "pair_1pct": 636.6107121633536,
+            "pair_5pct": 610.8890672274605,
+            "fixed_center": 90.42140359853389,
+            "adaptive_oracle": 1256.2866608556938
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 61,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 34,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 536.6536987241179,
+            "robust_single": 498.28314027969077,
+            "pair_0pct": 633.5685300672262,
+            "pair_1pct": 627.2328447665539,
+            "pair_5pct": 601.8901035638647,
+            "fixed_center": 642.9615589894048,
+            "adaptive_oracle": 1236.0410655973642
+          }
+        }
+      ]
+    },
+    {
+      "id": "r07-p1",
+      "nominal_range_m": 0.44,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 605.9334649402506,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 311.69093778539644,
+      "pair_nominal_rate_ratio": 0.5264046693839854,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1175.664846038741,
+            "robust_single": 1175.664846038741,
+            "pair_0pct": 659.1459618107199,
+            "pair_1pct": 652.5545021926127,
+            "pair_5pct": 626.188663720184,
+            "fixed_center": 1012.6268646089313,
+            "adaptive_oracle": 1212.6417256467378
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 64,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 500.03347688423264,
+            "robust_single": 500.03347688423264,
+            "pair_0pct": 636.8108147756511,
+            "pair_1pct": 630.4427066278945,
+            "pair_5pct": 604.9702740368687,
+            "fixed_center": 443.3548731597681,
+            "adaptive_oracle": 1245.9183431389813
+          }
+        }
+      ]
+    },
+    {
+      "id": "r07-p2",
+      "nominal_range_m": 0.44,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 7,
+        "robust_pair": [
+          1,
+          4
+        ],
+        "planning_pair_minimum": 623.9646694909861,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 320.2663033587433,
+      "pair_nominal_rate_ratio": 0.49638754847344485,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1204.5379346596492,
+            "robust_single": 1137.0282935263035,
+            "pair_0pct": 641.670816348045,
+            "pair_1pct": 635.2541081845646,
+            "pair_5pct": 609.5872755306427,
+            "fixed_center": 76.9111658900316,
+            "adaptive_oracle": 1254.5824090377178
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 41,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 538.9633879564062,
+            "robust_single": 509.735210652941,
+            "pair_0pct": 633.8114862127269,
+            "pair_1pct": 627.4733713505996,
+            "pair_5pct": 602.1209119020905,
+            "fixed_center": 626.1421618054596,
+            "adaptive_oracle": 1236.6615354132523
+          }
+        }
+      ]
+    },
+    {
+      "id": "r07-p3",
+      "nominal_range_m": 0.44,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 605.9334649402514,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 311.69093778539605,
+      "pair_nominal_rate_ratio": 0.5264046693839868,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 1173.4895633692413,
+            "robust_single": 1173.4895633692413,
+            "pair_0pct": 660.5301595156852,
+            "pair_1pct": 653.9248579205283,
+            "pair_5pct": 627.5036515399009,
+            "fixed_center": 1020.6142894686459,
+            "adaptive_oracle": 1215.1973721998183
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 520.0628671770179,
+            "robust_single": 520.0628671770179,
+            "pair_0pct": 640.61775439612,
+            "pair_1pct": 634.2115768521586,
+            "pair_5pct": 608.5868666763139,
+            "fixed_center": 465.85676864451557,
+            "adaptive_oracle": 1247.7834869387939
+          }
+        }
+      ]
+    },
+    {
+      "id": "r08-p0",
+      "nominal_range_m": 0.45999999999999996,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          2,
+          16
+        ],
+        "planning_pair_minimum": 497.7939293000496,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 260.84098238911776,
+      "pair_nominal_rate_ratio": 0.49970391622556776,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 979.9682933660508,
+            "robust_single": 979.9682933660508,
+            "pair_0pct": 524.2906695372119,
+            "pair_1pct": 519.0477628418398,
+            "pair_5pct": 498.0761360603513,
+            "fixed_center": 68.613045708373,
+            "adaptive_oracle": 1024.4844153996146
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 32,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 416.14604349294075,
+            "robust_single": 416.14604349294075,
+            "pair_0pct": 483.8172371274187,
+            "pair_1pct": 478.97906475614457,
+            "pair_5pct": 459.6263752710478,
+            "fixed_center": 551.4884307618968,
+            "adaptive_oracle": 1029.4261706549737
+          }
+        }
+      ]
+    },
+    {
+      "id": "r08-p1",
+      "nominal_range_m": 0.45999999999999996,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 5,
+        "robust_single": 5,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 498.590045315362,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 255.3352774422499,
+      "pair_nominal_rate_ratio": 0.5617066597089344,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 963.2731555248681,
+            "robust_single": 963.2731555248681,
+            "pair_0pct": 573.7396320650502,
+            "pair_1pct": 568.0022357443996,
+            "pair_5pct": 545.0526504617975,
+            "fixed_center": 842.0937626681862,
+            "adaptive_oracle": 1024.2205327515194
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 427.6487833152595,
+            "robust_single": 427.6487833152595,
+            "pair_0pct": 521.2221095255542,
+            "pair_1pct": 516.0098884302986,
+            "pair_5pct": 495.16100404927647,
+            "fixed_center": 372.2963267391857,
+            "adaptive_oracle": 1030.9149600998085
+          }
+        }
+      ]
+    },
+    {
+      "id": "r08-p2",
+      "nominal_range_m": 0.45999999999999996,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          2,
+          16
+        ],
+        "planning_pair_minimum": 497.7939293000504,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 260.8409823891183,
+      "pair_nominal_rate_ratio": 0.4997039162255667,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 127,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 973.4947684294359,
+            "robust_single": 973.4947684294359,
+            "pair_0pct": 524.0066166713946,
+            "pair_1pct": 518.7665505046807,
+            "pair_5pct": 497.8062858378249,
+            "fixed_center": 74.51846491335326,
+            "adaptive_oracle": 1025.695155931881
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 66,
+            "robust_single": 66,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 29,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 394.61831652694696,
+            "robust_single": 394.61831652694696,
+            "pair_0pct": 479.91221547563947,
+            "pair_1pct": 475.1130933208831,
+            "pair_5pct": 455.9166047018575,
+            "fixed_center": 565.206114424332,
+            "adaptive_oracle": 1031.1197397131843
+          }
+        }
+      ]
+    },
+    {
+      "id": "r08-p3",
+      "nominal_range_m": 0.45999999999999996,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 5,
+        "robust_single": 5,
+        "robust_pair": [
+          0,
+          3
+        ],
+        "planning_pair_minimum": 498.5900453153606,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 255.33527744224997,
+      "pair_nominal_rate_ratio": 0.5617066597089329,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 955.6910997298996,
+            "robust_single": 955.6910997298996,
+            "pair_0pct": 574.303094263074,
+            "pair_1pct": 568.5600633204433,
+            "pair_5pct": 545.5879395499204,
+            "fixed_center": 839.0579002346637,
+            "adaptive_oracle": 1021.8758087075342
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 58,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 390.7190660986642,
+            "robust_single": 390.7190660986642,
+            "pair_0pct": 521.4577592910628,
+            "pair_1pct": 516.2431816981521,
+            "pair_5pct": 495.3848713265096,
+            "fixed_center": 355.5453995701214,
+            "adaptive_oracle": 1025.5287758902564
+          }
+        }
+      ]
+    },
+    {
+      "id": "r09-p0",
+      "nominal_range_m": 0.48,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          2,
+          10
+        ],
+        "planning_pair_minimum": 409.82531542084064,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 215.95034284977766,
+      "pair_nominal_rate_ratio": 0.49985243118813655,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 106,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 812.7348588896397,
+            "robust_single": 812.7348588896397,
+            "pair_0pct": 434.82958233279896,
+            "pair_1pct": 430.481286509471,
+            "pair_5pct": 413.08810321615897,
+            "fixed_center": 98.83386109622622,
+            "adaptive_oracle": 838.0191330319145
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 32,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 323.43657218238445,
+            "robust_single": 323.43657218238445,
+            "pair_0pct": 416.42045729896597,
+            "pair_1pct": 412.2562527259763,
+            "pair_5pct": 395.59943443401767,
+            "fixed_center": 459.23360100102076,
+            "adaptive_oracle": 855.2719761519006
+          }
+        }
+      ]
+    },
+    {
+      "id": "r09-p1",
+      "nominal_range_m": 0.48,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 6,
+        "robust_pair": [
+          0,
+          8
+        ],
+        "planning_pair_minimum": 425.0688494361449,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 209.69240618010375,
+      "pair_nominal_rate_ratio": 0.5337611202294567,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 794.7832997352887,
+            "robust_single": 777.1413634444677,
+            "pair_0pct": 450.32144592396105,
+            "pair_1pct": 445.81823146472146,
+            "pair_5pct": 427.80537362776295,
+            "fixed_center": 645.9394966982607,
+            "adaptive_oracle": 872.9852805321619
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 54,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 369.0966413799275,
+            "robust_single": 350.7151491065749,
+            "pair_0pct": 426.31241173826913,
+            "pair_1pct": 422.04928762088645,
+            "pair_5pct": 404.99679115135564,
+            "fixed_center": 311.4947746407857,
+            "adaptive_oracle": 849.9924279491652
+          }
+        }
+      ]
+    },
+    {
+      "id": "r09-p2",
+      "nominal_range_m": 0.48,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          2,
+          10
+        ],
+        "planning_pair_minimum": 409.82531542084104,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 215.95034284977805,
+      "pair_nominal_rate_ratio": 0.499852431188136,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 97,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 810.0984327793266,
+            "robust_single": 810.0984327793266,
+            "pair_0pct": 434.32425728241003,
+            "pair_1pct": 429.9810147095859,
+            "pair_5pct": 412.6080444182895,
+            "fixed_center": 116.75731054052932,
+            "adaptive_oracle": 837.9828938023794
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 32,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 324.75161586980533,
+            "robust_single": 324.75161586980533,
+            "pair_0pct": 416.34030570699895,
+            "pair_1pct": 412.17690264992905,
+            "pair_5pct": 395.523290421649,
+            "fixed_center": 464.9872793387781,
+            "adaptive_oracle": 860.6759446842088
+          }
+        }
+      ]
+    },
+    {
+      "id": "r09-p3",
+      "nominal_range_m": 0.48,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 6,
+        "robust_pair": [
+          0,
+          8
+        ],
+        "planning_pair_minimum": 425.06884943614546,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 209.6924061801018,
+      "pair_nominal_rate_ratio": 0.5337611202294616,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 776.610708397225,
+            "robust_single": 788.9807845225132,
+            "pair_0pct": 451.0951554641993,
+            "pair_1pct": 446.5842039095573,
+            "pair_5pct": 428.5403976909893,
+            "fixed_center": 626.562996922091,
+            "adaptive_oracle": 872.7703712080928
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 54,
+            "robust_single": 49,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 52,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 386.6338038289424,
+            "robust_single": 366.37405695907773,
+            "pair_0pct": 428.0704052747127,
+            "pair_1pct": 423.78970122196563,
+            "pair_5pct": 406.66688501097707,
+            "fixed_center": 330.5903965177479,
+            "adaptive_oracle": 854.815958457346
+          }
+        }
+      ]
+    },
+    {
+      "id": "r10-p0",
+      "nominal_range_m": 0.5,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          3,
+          5
+        ],
+        "planning_pair_minimum": 329.11062053332773,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 179.78873815361771,
+      "pair_nominal_rate_ratio": 0.665303478319985,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 73,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 674.6803163429988,
+            "robust_single": 674.6803163429988,
+            "pair_0pct": 468.0028351629324,
+            "pair_1pct": 463.32280681130305,
+            "pair_5pct": 444.6026934047858,
+            "fixed_center": 175.42839736097807,
+            "adaptive_oracle": 694.0383384341376
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 42,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 300.95028576102146,
+            "robust_single": 300.95028576102146,
+            "pair_0pct": 339.5178921482033,
+            "pair_1pct": 336.12271322672126,
+            "pair_5pct": 322.5419975407931,
+            "fixed_center": 336.19096138308146,
+            "adaptive_oracle": 713.5368801232536
+          }
+        }
+      ]
+    },
+    {
+      "id": "r10-p1",
+      "nominal_range_m": 0.5,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 22,
+        "robust_pair": [
+          1,
+          19
+        ],
+        "planning_pair_minimum": 337.0366618684112,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 174.5734862560966,
+      "pair_nominal_rate_ratio": 0.5246498193725359,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 650.9875881122923,
+            "robust_single": 550.5259100703631,
+            "pair_0pct": 367.5601432628722,
+            "pair_1pct": 363.8845418302435,
+            "pair_5pct": 349.1821360997286,
+            "fixed_center": 443.9384899357222,
+            "adaptive_oracle": 721.4227771028411
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 63,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 50,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 297.71600130996535,
+            "robust_single": 236.58482711934002,
+            "pair_0pct": 330.86765368162486,
+            "pair_1pct": 327.55897714480864,
+            "pair_5pct": 314.32427099754364,
+            "fixed_center": 278.49311489280234,
+            "adaptive_oracle": 708.0733336389064
+          }
+        }
+      ]
+    },
+    {
+      "id": "r10-p2",
+      "nominal_range_m": 0.5,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          3,
+          5
+        ],
+        "planning_pair_minimum": 329.11062053332535,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 179.78873815361766,
+      "pair_nominal_rate_ratio": 0.665303478319985,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 68,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 671.3901833360046,
+            "robust_single": 671.3901833360046,
+            "pair_0pct": 466.8680019844034,
+            "pair_1pct": 462.19932196455943,
+            "pair_5pct": 443.5246018851832,
+            "fixed_center": 178.95171317454754,
+            "adaptive_oracle": 691.1850985540673
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 66,
+            "robust_single": 66,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 26,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 274.9119760092203,
+            "robust_single": 274.9119760092203,
+            "pair_0pct": 330.45822597999876,
+            "pair_1pct": 327.15364372019883,
+            "pair_5pct": 313.93531468099883,
+            "fixed_center": 361.649270786986,
+            "adaptive_oracle": 714.8278679124994
+          }
+        }
+      ]
+    },
+    {
+      "id": "r10-p3",
+      "nominal_range_m": 0.5,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 22,
+        "robust_pair": [
+          1,
+          19
+        ],
+        "planning_pair_minimum": 337.0366618684098,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 174.57348625609504,
+      "pair_nominal_rate_ratio": 0.52464981937254,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 657.1577387849495,
+            "robust_single": 549.8810233902784,
+            "pair_0pct": 367.6978639593353,
+            "pair_1pct": 364.0208853197419,
+            "pair_5pct": 349.31297076136843,
+            "fixed_center": 454.6270432612155,
+            "adaptive_oracle": 722.7974499939487
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 51,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 296.39186443070605,
+            "robust_single": 229.269487183658,
+            "pair_0pct": 330.56046538070655,
+            "pair_1pct": 327.2548607268995,
+            "pair_5pct": 314.03244211167123,
+            "fixed_center": 282.71732913973005,
+            "adaptive_oracle": 710.8574834231191
+          }
+        }
+      ]
+    },
+    {
+      "id": "r11-p0",
+      "nominal_range_m": 0.52,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          4,
+          21
+        ],
+        "planning_pair_minimum": 265.643645191635,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 156.30463681809405,
+      "pair_nominal_rate_ratio": 0.5398031998266893,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 39,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 590.0217197352308,
+            "robust_single": 590.0217197352308,
+            "pair_0pct": 333.786177340652,
+            "pair_1pct": 330.4483155672455,
+            "pair_5pct": 317.0968684736194,
+            "fixed_center": 242.2336426321631,
+            "adaptive_oracle": 608.3637133531058
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 32,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 285.60636802934016,
+            "robust_single": 285.60636802934016,
+            "pair_0pct": 270.0571379797941,
+            "pair_1pct": 267.35656659999614,
+            "pair_5pct": 256.55428108080434,
+            "fixed_center": 305.6123225496188,
+            "adaptive_oracle": 603.0232217882519
+          }
+        }
+      ]
+    },
+    {
+      "id": "r11-p1",
+      "nominal_range_m": 0.52,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 32,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 259.7951119370635,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 149.3285927051787,
+      "pair_nominal_rate_ratio": 0.6531144456653226,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 28,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 561.0020619542682,
+            "robust_single": 417.8364097202719,
+            "pair_0pct": 383.3321702862885,
+            "pair_1pct": 379.49884858342557,
+            "pair_5pct": 364.1655617719741,
+            "fixed_center": 290.4622702330439,
+            "adaptive_oracle": 600.851417293317
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 63,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 40,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 267.68732471642403,
+            "robust_single": 188.6637274891586,
+            "pair_0pct": 297.60144427682394,
+            "pair_1pct": 294.6254298340557,
+            "pair_5pct": 282.7213720629827,
+            "fixed_center": 286.8451558774108,
+            "adaptive_oracle": 599.7876886253387
+          }
+        }
+      ]
+    },
+    {
+      "id": "r11-p2",
+      "nominal_range_m": 0.52,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          4,
+          21
+        ],
+        "planning_pair_minimum": 265.6436451916339,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 156.30463681809363,
+      "pair_nominal_rate_ratio": 0.5398031998266911,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 43,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 585.2352638737932,
+            "robust_single": 585.2352638737932,
+            "pair_0pct": 333.2368570395215,
+            "pair_1pct": 329.90448846912625,
+            "pair_5pct": 316.57501418754543,
+            "fixed_center": 227.50388420276272,
+            "adaptive_oracle": 603.8344847490281
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 55,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 54,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 262.1204749765509,
+            "robust_single": 262.1204749765509,
+            "pair_0pct": 267.7802302449886,
+            "pair_1pct": 265.1024279425388,
+            "pair_5pct": 254.3912187327392,
+            "fixed_center": 243.96736252668808,
+            "adaptive_oracle": 596.146406725958
+          }
+        }
+      ]
+    },
+    {
+      "id": "r11-p3",
+      "nominal_range_m": 0.52,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 32,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 259.79511193706065,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 149.3285927051777,
+      "pair_nominal_rate_ratio": 0.6531144456653246,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 23,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 562.33940186428,
+            "robust_single": 417.17929492869166,
+            "pair_0pct": 383.7338919714236,
+            "pair_1pct": 379.89655305170936,
+            "pair_5pct": 364.5471973728524,
+            "fixed_center": 295.4393001314423,
+            "adaptive_oracle": 597.8393206304481
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 52,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 51,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 251.55606961250885,
+            "robust_single": 184.75391171218791,
+            "pair_0pct": 292.5219500708779,
+            "pair_1pct": 289.59673057016914,
+            "pair_5pct": 277.89585256733403,
+            "fixed_center": 255.68066211088276,
+            "adaptive_oracle": 600.6216023228342
+          }
+        }
+      ]
+    },
+    {
+      "id": "r12-p0",
+      "nominal_range_m": 0.54,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 15,
+        "robust_pair": [
+          1,
+          13
+        ],
+        "planning_pair_minimum": 250.31404753910056,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 128.77114782771818,
+      "pair_nominal_rate_ratio": 0.5168394113522684,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 10,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 482.1892932013711,
+            "robust_single": 425.59348799814336,
+            "pair_0pct": 267.39379537562775,
+            "pair_1pct": 264.71985742187144,
+            "pair_5pct": 254.02410560684635,
+            "fixed_center": 280.82370296743375,
+            "adaptive_oracle": 515.2550440788241
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 63,
+            "robust_single": 54,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 47,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 219.12441289429165,
+            "robust_single": 185.81835363703033,
+            "pair_0pct": 244.8791150648743,
+            "pair_1pct": 242.43032391422557,
+            "pair_5pct": 232.63515931163056,
+            "fixed_center": 214.33313513189887,
+            "adaptive_oracle": 507.7596089358041
+          }
+        }
+      ]
+    },
+    {
+      "id": "r12-p1",
+      "nominal_range_m": 0.54,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          2,
+          9
+        ],
+        "planning_pair_minimum": 240.4409836885293,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 128.86488270569544,
+      "pair_nominal_rate_ratio": 0.533992344743216,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 482.8430395427065,
+            "robust_single": 482.8430395427065,
+            "pair_0pct": 274.760806167651,
+            "pair_1pct": 272.0131981059745,
+            "pair_5pct": 261.0227658592685,
+            "fixed_center": 165.94662375980596,
+            "adaptive_oracle": 496.4812144902606
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 43,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 183.1243854405279,
+            "robust_single": 183.1243854405279,
+            "pair_0pct": 244.962413420234,
+            "pair_1pct": 242.51278928603162,
+            "pair_5pct": 232.71429274922224,
+            "fixed_center": 238.11616295196887,
+            "adaptive_oracle": 510.9313362353818
+          }
+        }
+      ]
+    },
+    {
+      "id": "r12-p2",
+      "nominal_range_m": 0.54,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 15,
+        "robust_pair": [
+          1,
+          13
+        ],
+        "planning_pair_minimum": 250.31404753910093,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 128.77114782771767,
+      "pair_nominal_rate_ratio": 0.5168394113522706,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 5,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 489.9982916769028,
+            "robust_single": 429.7083190441526,
+            "pair_0pct": 267.4887760628216,
+            "pair_1pct": 264.8138883021934,
+            "pair_5pct": 254.1143372596805,
+            "fixed_center": 289.9551969041965,
+            "adaptive_oracle": 514.4008177548633
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 52,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 48,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 244.76818989529147,
+            "robust_single": 210.9196160109766,
+            "pair_0pct": 248.38039496761536,
+            "pair_1pct": 245.89659101793916,
+            "pair_5pct": 235.96137521923453,
+            "fixed_center": 214.4310056620365,
+            "adaptive_oracle": 508.427444923558
+          }
+        }
+      ]
+    },
+    {
+      "id": "r12-p3",
+      "nominal_range_m": 0.54,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          2,
+          9
+        ],
+        "planning_pair_minimum": 240.44098368852832,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 128.8648827056951,
+      "pair_nominal_rate_ratio": 0.5339923447432168,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 53,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 482.71001984755225,
+            "robust_single": 482.71001984755225,
+            "pair_0pct": 274.74473778657466,
+            "pair_1pct": 271.997290408709,
+            "pair_5pct": 261.007500897246,
+            "fixed_center": 165.76940277867996,
+            "adaptive_oracle": 498.2972543137134
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 61,
+            "robust_single": 61,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 43,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 211.7416147485308,
+            "robust_single": 211.7416147485308,
+            "pair_0pct": 247.8920936092886,
+            "pair_1pct": 245.41317267319567,
+            "pair_5pct": 235.49748892882414,
+            "fixed_center": 240.80782743585678,
+            "adaptive_oracle": 512.6773828865921
+          }
+        }
+      ]
+    },
+    {
+      "id": "r13-p0",
+      "nominal_range_m": 0.56,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 20,
+        "robust_pair": [
+          2,
+          9
+        ],
+        "planning_pair_minimum": 211.29863821301777,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 105.11458686891031,
+      "pair_nominal_rate_ratio": 0.5430427045058323,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 395.9908798381663,
+            "robust_single": 342.20135229683825,
+            "pair_0pct": 229.33692123277316,
+            "pair_1pct": 227.04355202044542,
+            "pair_5pct": 217.8700751711345,
+            "fixed_center": 296.0812105994541,
+            "adaptive_oracle": 437.3232250404449
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 65,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 65,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 169.62317684418286,
+            "robust_single": 140.9170699102516,
+            "pair_0pct": 211.65567790075175,
+            "pair_1pct": 209.53912112174422,
+            "pair_5pct": 201.07289400571415,
+            "fixed_center": 150.70998186676428,
+            "adaptive_oracle": 433.8102707216741
+          }
+        }
+      ]
+    },
+    {
+      "id": "r13-p1",
+      "nominal_range_m": 0.56,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          0,
+          7
+        ],
+        "planning_pair_minimum": 214.6137485711467,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 108.65919877341769,
+      "pair_nominal_rate_ratio": 0.5408419906354757,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 79,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 402.45574664693703,
+            "robust_single": 402.45574664693703,
+            "pair_0pct": 235.14475345254544,
+            "pair_1pct": 232.79330591802,
+            "pair_5pct": 223.38751577991817,
+            "fixed_center": 83.11755178978962,
+            "adaptive_oracle": 431.07751043803614
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 30,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 155.73860320660535,
+            "robust_single": 155.73860320660535,
+            "pair_0pct": 214.8779827484389,
+            "pair_1pct": 212.7292029209545,
+            "pair_5pct": 204.13408361101693,
+            "fixed_center": 236.8240138180534,
+            "adaptive_oracle": 435.0099899619869
+          }
+        }
+      ]
+    },
+    {
+      "id": "r13-p2",
+      "nominal_range_m": 0.56,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 20,
+        "robust_pair": [
+          2,
+          9
+        ],
+        "planning_pair_minimum": 211.29863821301805,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 105.1145868689106,
+      "pair_nominal_rate_ratio": 0.5430427045058313,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 392.52816144544704,
+            "robust_single": 341.18111024335474,
+            "pair_0pct": 228.99466088487657,
+            "pair_1pct": 226.7047142760278,
+            "pair_5pct": 217.54492784063277,
+            "fixed_center": 301.2826702981371,
+            "adaptive_oracle": 438.42075762535114
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 63,
+            "robust_single": 66,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 57,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 162.24595131215642,
+            "robust_single": 136.11183970266967,
+            "pair_0pct": 211.6278271720671,
+            "pair_1pct": 209.51154890034644,
+            "pair_5pct": 201.04643581346375,
+            "fixed_center": 149.44441059373486,
+            "adaptive_oracle": 436.18194634711693
+          }
+        }
+      ]
+    },
+    {
+      "id": "r13-p3",
+      "nominal_range_m": 0.56,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 4,
+        "robust_pair": [
+          0,
+          7
+        ],
+        "planning_pair_minimum": 214.6137485711474,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 108.659198773418,
+      "pair_nominal_rate_ratio": 0.5408419906354742,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 81,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 406.0704215071212,
+            "robust_single": 406.0704215071212,
+            "pair_0pct": 235.47165061089538,
+            "pair_1pct": 233.11693410478642,
+            "pair_5pct": 223.6980680803506,
+            "fixed_center": 84.46145118207816,
+            "adaptive_oracle": 429.3919884312743
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 32,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 176.8370560616765,
+            "robust_single": 176.8370560616765,
+            "pair_0pct": 216.67464414047026,
+            "pair_1pct": 214.50789769906555,
+            "pair_5pct": 205.84091193344676,
+            "fixed_center": 226.96190984248807,
+            "adaptive_oracle": 435.2605073835889
+          }
+        }
+      ]
+    },
+    {
+      "id": "r14-p0",
+      "nominal_range_m": 0.5800000000000001,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 7,
+        "robust_single": 7,
+        "robust_pair": [
+          2,
+          13
+        ],
+        "planning_pair_minimum": 174.39518686775372,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 89.08473302078883,
+      "pair_nominal_rate_ratio": 0.5457816837053188,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 334.38345010265755,
+            "robust_single": 334.38345010265755,
+            "pair_0pct": 195.00390768634452,
+            "pair_1pct": 193.05386860948104,
+            "pair_5pct": 185.25371230202725,
+            "fixed_center": 295.0284028647713,
+            "adaptive_oracle": 370.8998402276841
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 66,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 133.33599771730337,
+            "robust_single": 133.33599771730337,
+            "pair_0pct": 176.31984902385813,
+            "pair_1pct": 174.55665053361952,
+            "pair_5pct": 167.5038565726652,
+            "fixed_center": 124.52759223498526,
+            "adaptive_oracle": 373.24273925775174
+          }
+        }
+      ]
+    },
+    {
+      "id": "r14-p1",
+      "nominal_range_m": 0.5800000000000001,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 9,
+        "robust_pair": [
+          0,
+          20
+        ],
+        "planning_pair_minimum": 176.11781446206288,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 96.36799988573384,
+      "pair_nominal_rate_ratio": 0.499177215191925,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 113,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 362.2071678220989,
+            "robust_single": 331.6544343822196,
+            "pair_0pct": 193.16382869223224,
+            "pair_1pct": 191.23219040530992,
+            "pair_5pct": 183.50563725762066,
+            "fixed_center": 32.46231518865483,
+            "adaptive_oracle": 377.37303786675943
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 34,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 163.54443904334732,
+            "robust_single": 148.61125771337638,
+            "pair_0pct": 173.24529639288662,
+            "pair_1pct": 171.51284342895775,
+            "pair_5pct": 164.58303157324227,
+            "fixed_center": 186.013089961574,
+            "adaptive_oracle": 372.8668910199288
+          }
+        }
+      ]
+    },
+    {
+      "id": "r14-p2",
+      "nominal_range_m": 0.5800000000000001,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 7,
+        "robust_single": 7,
+        "robust_pair": [
+          2,
+          13
+        ],
+        "planning_pair_minimum": 174.39518686775347,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 89.08473302078856,
+      "pair_nominal_rate_ratio": 0.5457816837053201,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 332.65349861405025,
+            "robust_single": 332.65349861405025,
+            "pair_0pct": 194.96636595791455,
+            "pair_1pct": 193.01670229833542,
+            "pair_5pct": 185.21804766001878,
+            "fixed_center": 294.05457522388156,
+            "adaptive_oracle": 370.66449396308974
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 136.74022913897386,
+            "robust_single": 136.74022913897386,
+            "pair_0pct": 176.0396220275407,
+            "pair_1pct": 174.27922580726528,
+            "pair_5pct": 167.23764092616364,
+            "fixed_center": 129.43546712586357,
+            "adaptive_oracle": 374.3128874232266
+          }
+        }
+      ]
+    },
+    {
+      "id": "r14-p3",
+      "nominal_range_m": 0.5800000000000001,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 9,
+        "robust_pair": [
+          0,
+          20
+        ],
+        "planning_pair_minimum": 176.11781446205813,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 96.36799988573344,
+      "pair_nominal_rate_ratio": 0.499177215191924,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 119,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 357.7910335950095,
+            "robust_single": 329.04621722246884,
+            "pair_0pct": 192.8379332032457,
+            "pair_1pct": 190.9095538712133,
+            "pair_5pct": 183.19603654308344,
+            "fixed_center": 30.807664124545436,
+            "adaptive_oracle": 377.1829213742826
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 68,
+            "robust_single": 69,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 35,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 150.9559126348753,
+            "robust_single": 134.39530472924108,
+            "pair_0pct": 171.94793924523927,
+            "pair_1pct": 170.2284598527869,
+            "pair_5pct": 163.3505422829773,
+            "fixed_center": 206.74862185071703,
+            "adaptive_oracle": 373.0531642209496
+          }
+        }
+      ]
+    },
+    {
+      "id": "r15-p0",
+      "nominal_range_m": 0.6,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          2,
+          4
+        ],
+        "planning_pair_minimum": 156.22507519316306,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 80.54238388655105,
+      "pair_nominal_rate_ratio": 0.5505185041085713,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 304.23817574753645,
+            "robust_single": 304.23817574753645,
+            "pair_0pct": 177.26244400794792,
+            "pair_1pct": 175.48981956786844,
+            "pair_5pct": 168.3993218075505,
+            "fixed_center": 264.0035915279095,
+            "adaptive_oracle": 312.8316942447456
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 63,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 126.47019163727431,
+            "robust_single": 126.47019163727431,
+            "pair_0pct": 158.4741994091521,
+            "pair_1pct": 156.88945741506058,
+            "pair_5pct": 150.55048943869448,
+            "fixed_center": 106.88731140748287,
+            "adaptive_oracle": 318.528483331552
+          }
+        }
+      ]
+    },
+    {
+      "id": "r15-p1",
+      "nominal_range_m": 0.6,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 1,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 161.53809140454428,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 83.00064821473778,
+      "pair_nominal_rate_ratio": 0.5480938922051317,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 313.49824094672704,
+            "robust_single": 313.49824094672704,
+            "pair_0pct": 181.8224763507115,
+            "pair_1pct": 180.00425158720435,
+            "pair_5pct": 172.73135253317588,
+            "fixed_center": 17.638132767071355,
+            "adaptive_oracle": 319.40692918258253
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 38,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 137.6930304994868,
+            "robust_single": 137.6930304994868,
+            "pair_0pct": 163.40721075002702,
+            "pair_1pct": 161.77313864252676,
+            "pair_5pct": 155.23685021252567,
+            "fixed_center": 167.04324778039074,
+            "adaptive_oracle": 317.61602935327187
+          }
+        }
+      ]
+    },
+    {
+      "id": "r15-p2",
+      "nominal_range_m": 0.6,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          2,
+          4
+        ],
+        "planning_pair_minimum": 156.22507519316338,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 80.54238388655119,
+      "pair_nominal_rate_ratio": 0.5505185041085705,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 300.36980896570617,
+            "robust_single": 300.36980896570617,
+            "pair_0pct": 176.84978179073147,
+            "pair_1pct": 175.08128397282414,
+            "pair_5pct": 168.0072927011949,
+            "fixed_center": 261.53723599803254,
+            "adaptive_oracle": 312.58768203476495
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 63,
+            "robust_single": 63,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 59,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 131.1089399526591,
+            "robust_single": 131.1089399526591,
+            "pair_0pct": 159.12567587545374,
+            "pair_1pct": 157.5344191166992,
+            "pair_5pct": 151.16939208168105,
+            "fixed_center": 114.65499456422114,
+            "adaptive_oracle": 317.34637928522847
+          }
+        }
+      ]
+    },
+    {
+      "id": "r15-p3",
+      "nominal_range_m": 0.6,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 1,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 161.53809140454388,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 83.00064821473775,
+      "pair_nominal_rate_ratio": 0.548093892205132,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 314.2019659355966,
+            "robust_single": 314.2019659355966,
+            "pair_0pct": 181.9056598107244,
+            "pair_1pct": 180.08660321261715,
+            "pair_5pct": 172.81037682018814,
+            "fixed_center": 16.212737479466334,
+            "adaptive_oracle": 319.9283139606041
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 55,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 40,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 151.31766151015057,
+            "robust_single": 151.31766151015057,
+            "pair_0pct": 164.27123787758342,
+            "pair_1pct": 162.6285254988076,
+            "pair_5pct": 156.05767598370426,
+            "fixed_center": 154.29302128968226,
+            "adaptive_oracle": 316.25613609277514
+          }
+        }
+      ]
+    },
+    {
+      "id": "r16-p0",
+      "nominal_range_m": 0.62,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 8,
+        "robust_pair": [
+          3,
+          5
+        ],
+        "planning_pair_minimum": 134.52416346002937,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 67.98637585814492,
+      "pair_nominal_rate_ratio": 0.5343298942911848,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 250.6069507395766,
+            "robust_single": 245.26043533490756,
+            "pair_0pct": 145.50818911966365,
+            "pair_1pct": 144.053107228467,
+            "pair_5pct": 138.23277966368047,
+            "fixed_center": 218.41883528157587,
+            "adaptive_oracle": 269.1775778052722
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 71,
+            "robust_single": 70,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 60,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 90.62925835261353,
+            "robust_single": 89.77921515120218,
+            "pair_0pct": 135.74658322730355,
+            "pair_1pct": 134.3891173950305,
+            "pair_5pct": 128.95925406593835,
+            "fixed_center": 93.74518407759959,
+            "adaptive_oracle": 270.1066219535557
+          }
+        }
+      ]
+    },
+    {
+      "id": "r16-p1",
+      "nominal_range_m": 0.62,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 10,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 136.75720118799023,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 68.14265377967112,
+      "pair_nominal_rate_ratio": 0.5444185605637775,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 113,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 258.42101256680553,
+            "robust_single": 241.94786620762554,
+            "pair_0pct": 149.03250058055875,
+            "pair_1pct": 147.54217557475317,
+            "pair_5pct": 141.58087555153077,
+            "fixed_center": 28.00835250868024,
+            "adaptive_oracle": 273.2246700448259
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 26,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 110.56417485503326,
+            "robust_single": 94.38353975280499,
+            "pair_0pct": 139.89832687213243,
+            "pair_1pct": 138.49934360341112,
+            "pair_5pct": 132.9034105285258,
+            "fixed_center": 155.5229203768337,
+            "adaptive_oracle": 270.8924237686649
+          }
+        }
+      ]
+    },
+    {
+      "id": "r16-p2",
+      "nominal_range_m": 0.62,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 4,
+        "robust_single": 8,
+        "robust_pair": [
+          3,
+          5
+        ],
+        "planning_pair_minimum": 134.52416346002923,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 67.9863758581447,
+      "pair_nominal_rate_ratio": 0.5343298942911866,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 254.58489906202746,
+            "robust_single": 247.47544108329825,
+            "pair_0pct": 145.7399815104102,
+            "pair_1pct": 144.28258169530608,
+            "pair_5pct": 138.45298243488966,
+            "fixed_center": 217.18815766019313,
+            "adaptive_oracle": 272.8628329253012
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 61,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 64,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 116.86533237143527,
+            "robust_single": 110.73234104254487,
+            "pair_0pct": 137.27882897300321,
+            "pair_1pct": 135.9060406832732,
+            "pair_5pct": 130.41488752435305,
+            "fixed_center": 103.05447093834599,
+            "adaptive_oracle": 271.86343837979064
+          }
+        }
+      ]
+    },
+    {
+      "id": "r16-p3",
+      "nominal_range_m": 0.62,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 10,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 136.7572011879901,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 68.14265377967084,
+      "pair_nominal_rate_ratio": 0.5444185605637797,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 113,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 253.44368367233767,
+            "robust_single": 242.4767879439247,
+            "pair_0pct": 148.73930127560692,
+            "pair_1pct": 147.25190826285086,
+            "pair_5pct": 141.30233621182657,
+            "fixed_center": 23.653303629249947,
+            "adaptive_oracle": 272.349894809738
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 65,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 28,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 114.8845137858235,
+            "robust_single": 99.76987475496352,
+            "pair_0pct": 139.81323097453497,
+            "pair_1pct": 138.41509866478958,
+            "pair_5pct": 132.82256942580818,
+            "fixed_center": 149.96459486603908,
+            "adaptive_oracle": 270.48683581520834
+          }
+        }
+      ]
+    },
+    {
+      "id": "r17-p0",
+      "nominal_range_m": 0.64,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 122.5256374854539,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 55.54849037863468,
+      "pair_nominal_rate_ratio": 0.5608394814561842,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 208.98386922487055,
+            "robust_single": 208.98386922487055,
+            "pair_0pct": 125.72666881449084,
+            "pair_1pct": 124.46940212634593,
+            "pair_5pct": 119.44033537376629,
+            "fixed_center": 165.39922933012127,
+            "adaptive_oracle": 238.74849329729602
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 62,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 100.32859851124287,
+            "robust_single": 100.32859851124287,
+            "pair_0pct": 123.79402494297555,
+            "pair_1pct": 122.55608469354581,
+            "pair_5pct": 117.60432369582679,
+            "fixed_center": 86.35002135291334,
+            "adaptive_oracle": 232.66405145723556
+          }
+        }
+      ]
+    },
+    {
+      "id": "r17-p1",
+      "nominal_range_m": 0.64,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 122.10708934271806,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 53.972443670484495,
+      "pair_nominal_rate_ratio": 0.5627129778770253,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 85,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 207.36783474749424,
+            "robust_single": 207.36783474749424,
+            "pair_0pct": 122.67930186436973,
+            "pair_1pct": 121.45250884572604,
+            "pair_5pct": 116.54533677115126,
+            "fixed_center": 41.27223386485883,
+            "adaptive_oracle": 234.07002688104626
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 42,
+            "robust_single": 42,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 35,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 110.4075523294166,
+            "robust_single": 110.4075523294166,
+            "pair_0pct": 122.73243014018264,
+            "pair_1pct": 121.50510583878082,
+            "pair_5pct": 116.5958086331735,
+            "fixed_center": 112.98356816470584,
+            "adaptive_oracle": 236.62484534034854
+          }
+        }
+      ]
+    },
+    {
+      "id": "r17-p2",
+      "nominal_range_m": 0.64,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 122.52563748545387,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 55.54849037863513,
+      "pair_nominal_rate_ratio": 0.5608394814561799,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 208.12002541544354,
+            "robust_single": 208.12002541544354,
+            "pair_0pct": 125.76809381709211,
+            "pair_1pct": 124.51041287892116,
+            "pair_5pct": 119.47968912623749,
+            "fixed_center": 164.31523124320842,
+            "adaptive_oracle": 237.54262569076332
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 45,
+            "robust_single": 45,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 48,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 112.36697204898971,
+            "robust_single": 112.36697204898971,
+            "pair_0pct": 124.02014869949542,
+            "pair_1pct": 122.77994721250047,
+            "pair_5pct": 117.81914126452065,
+            "fixed_center": 96.8193998162823,
+            "adaptive_oracle": 235.55858812213955
+          }
+        }
+      ]
+    },
+    {
+      "id": "r17-p3",
+      "nominal_range_m": 0.64,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 122.10708934271806,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 53.972443670484914,
+      "pair_nominal_rate_ratio": 0.5627129778770212,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 85,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 205.5352789631064,
+            "robust_single": 205.5352789631064,
+            "pair_0pct": 122.6682978022138,
+            "pair_1pct": 121.44161482419166,
+            "pair_5pct": 116.5348829121031,
+            "fixed_center": 43.021104000362556,
+            "adaptive_oracle": 233.19508444484924
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 53,
+            "robust_single": 53,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 38,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 108.47181843765682,
+            "robust_single": 108.47181843765682,
+            "pair_0pct": 122.69730917017857,
+            "pair_1pct": 121.47033607847678,
+            "pair_5pct": 116.56244371166963,
+            "fixed_center": 115.31292330450097,
+            "adaptive_oracle": 235.99794424283868
+          }
+        }
+      ]
+    },
+    {
+      "id": "r18-p0",
+      "nominal_range_m": 0.6599999999999999,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 9,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 103.91618654755405,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 52.8759363458845,
+      "pair_nominal_rate_ratio": 0.4999430343129473,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 12,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 199.5545563048666,
+            "robust_single": 184.94268238984128,
+            "pair_0pct": 106.93825878291169,
+            "pair_1pct": 105.86887619508256,
+            "pair_5pct": 101.5913458437661,
+            "fixed_center": 118.41845578873722,
+            "adaptive_oracle": 204.14023142485314
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 52,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 86.8353300889863,
+            "robust_single": 76.91258374584993,
+            "pair_0pct": 106.81333361910741,
+            "pair_1pct": 105.74520028291633,
+            "pair_5pct": 101.47266693815203,
+            "fixed_center": 90.42513210153867,
+            "adaptive_oracle": 203.00151919737647
+          }
+        }
+      ]
+    },
+    {
+      "id": "r18-p1",
+      "nominal_range_m": 0.6599999999999999,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 7,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 105.58399196188745,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 52.22166177028682,
+      "pair_nominal_rate_ratio": 0.5321631264437339,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 49,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 194.92653556776264,
+            "robust_single": 188.61397131776226,
+            "pair_0pct": 111.76399818494276,
+            "pair_1pct": 110.64635820309331,
+            "pair_5pct": 106.1757982756956,
+            "fixed_center": 70.67532702463656,
+            "adaptive_oracle": 201.64590914838706
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 50,
+            "robust_single": 50,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 41,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 85.77914466188973,
+            "robust_single": 83.4755660533821,
+            "pair_0pct": 107.30601780228763,
+            "pair_1pct": 106.23295762426474,
+            "pair_5pct": 101.94071691217324,
+            "fixed_center": 105.10062682295953,
+            "adaptive_oracle": 204.03027555251728
+          }
+        }
+      ]
+    },
+    {
+      "id": "r18-p2",
+      "nominal_range_m": 0.6599999999999999,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 9,
+        "robust_pair": [
+          1,
+          3
+        ],
+        "planning_pair_minimum": 103.91618654755408,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 52.87593634588465,
+      "pair_nominal_rate_ratio": 0.49994303431294623,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 16,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 198.16770811881275,
+            "robust_single": 183.93050585482092,
+            "pair_0pct": 106.90609780594406,
+            "pair_1pct": 105.83703682788462,
+            "pair_5pct": 101.56079291564686,
+            "fixed_center": 117.13452734844431,
+            "adaptive_oracle": 204.5468980719388
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 44,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 86.2492182226224,
+            "robust_single": 76.5135601075361,
+            "pair_0pct": 106.86284888713121,
+            "pair_1pct": 105.79422039825988,
+            "pair_5pct": 101.51970644277463,
+            "fixed_center": 90.98122671176216,
+            "adaptive_oracle": 204.0905324307867
+          }
+        }
+      ]
+    },
+    {
+      "id": "r18-p3",
+      "nominal_range_m": 0.6599999999999999,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 7,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 105.58399196188735,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 52.221661770286914,
+      "pair_nominal_rate_ratio": 0.5321631264437331,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 58,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 194.6194829424806,
+            "robust_single": 188.07809854107728,
+            "pair_0pct": 111.74060874811724,
+            "pair_1pct": 110.62320266063607,
+            "pair_5pct": 106.15357831071137,
+            "fixed_center": 69.55444589516611,
+            "adaptive_oracle": 203.7856974709643
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 53,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 87.07675787353398,
+            "robust_single": 80.87265965825704,
+            "pair_0pct": 107.11102883628487,
+            "pair_1pct": 106.03991854792201,
+            "pair_5pct": 101.75547739447063,
+            "fixed_center": 84.38526914012336,
+            "adaptive_oracle": 203.20519033993253
+          }
+        }
+      ]
+    },
+    {
+      "id": "r19-p0",
+      "nominal_range_m": 0.6799999999999999,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 17,
+        "robust_pair": [
+          2,
+          4
+        ],
+        "planning_pair_minimum": 85.63726467828539,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 45.901433439389855,
+      "pair_nominal_rate_ratio": 0.514892008953402,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 37,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 171.73634838120023,
+            "robust_single": 147.71618114576364,
+            "pair_0pct": 95.32941757316155,
+            "pair_1pct": 94.37612339742992,
+            "pair_5pct": 90.56294669450347,
+            "fixed_center": 75.29751872731504,
+            "adaptive_oracle": 177.72017414174456
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 42,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 73.23398406120327,
+            "robust_single": 63.259054216563214,
+            "pair_0pct": 91.79424400452163,
+            "pair_1pct": 90.87630156447642,
+            "pair_5pct": 87.20453180429556,
+            "fixed_center": 87.19312873539539,
+            "adaptive_oracle": 178.85082325879134
+          }
+        }
+      ]
+    },
+    {
+      "id": "r19-p1",
+      "nominal_range_m": 0.6799999999999999,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 87.33518293550895,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 47.51220818826721,
+      "pair_nominal_rate_ratio": 0.5013085052676188,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 23,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 178.91618515437258,
+            "robust_single": 178.91618515437258,
+            "pair_0pct": 95.70060971197898,
+            "pair_1pct": 94.74360361485918,
+            "pair_5pct": 90.91557922638003,
+            "fixed_center": 90.9754381213024,
+            "adaptive_oracle": 182.2703014524965
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 48,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 75.20438873261809,
+            "robust_single": 75.20438873261809,
+            "pair_0pct": 93.55189827541193,
+            "pair_1pct": 92.6163792926578,
+            "pair_5pct": 88.87430336164132,
+            "fixed_center": 80.32576156055651,
+            "adaptive_oracle": 179.0094736168054
+          }
+        }
+      ]
+    },
+    {
+      "id": "r19-p2",
+      "nominal_range_m": 0.6799999999999999,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 17,
+        "robust_pair": [
+          2,
+          4
+        ],
+        "planning_pair_minimum": 85.63726467828542,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 45.90143343938975,
+      "pair_nominal_rate_ratio": 0.5148920089534041,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 48,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 170.4733537020511,
+            "robust_single": 145.98919896233437,
+            "pair_0pct": 95.09689439506835,
+            "pair_1pct": 94.14592545111766,
+            "pair_5pct": 90.34204967531491,
+            "fixed_center": 73.41247708169047,
+            "adaptive_oracle": 177.92261631892308
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 65,
+            "robust_single": 70,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 44,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 60.618096513421754,
+            "robust_single": 50.731590330516234,
+            "pair_0pct": 90.57534125450927,
+            "pair_1pct": 89.66958784196416,
+            "pair_5pct": 86.0465741917838,
+            "fixed_center": 81.3517325420502,
+            "adaptive_oracle": 180.8108367178176
+          }
+        }
+      ]
+    },
+    {
+      "id": "r19-p3",
+      "nominal_range_m": 0.6799999999999999,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          0,
+          2
+        ],
+        "planning_pair_minimum": 87.33518293550895,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 47.51220818826718,
+      "pair_nominal_rate_ratio": 0.50130850526762,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 21,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 178.32300177923707,
+            "robust_single": 178.32300177923707,
+            "pair_0pct": 95.65453665297957,
+            "pair_1pct": 94.69799128644978,
+            "pair_5pct": 90.87180982033058,
+            "fixed_center": 91.31589802781127,
+            "adaptive_oracle": 181.74357293161353
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 65,
+            "robust_single": 65,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 55,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 68.77510700029843,
+            "robust_single": 68.77510700029843,
+            "pair_0pct": 93.82025833445753,
+            "pair_1pct": 92.88205575111296,
+            "pair_5pct": 89.12924541773467,
+            "fixed_center": 76.08194821511901,
+            "adaptive_oracle": 179.0051904379763
+          }
+        }
+      ]
+    },
+    {
+      "id": "r20-p0",
+      "nominal_range_m": 0.7,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 10,
+        "robust_pair": [
+          3,
+          5
+        ],
+        "planning_pair_minimum": 73.53690591422574,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 37.9213637283106,
+      "pair_nominal_rate_ratio": 0.5813759829803464,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 69,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 141.33108354433168,
+            "robust_single": 138.64419549976463,
+            "pair_0pct": 87.71410738663192,
+            "pair_1pct": 86.83696631276561,
+            "pair_5pct": 83.3284020173003,
+            "fixed_center": 37.02978459933895,
+            "adaptive_oracle": 156.13491234676218
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 34,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 64.80061841827873,
+            "robust_single": 58.71061635530028,
+            "pair_0pct": 78.25576810791392,
+            "pair_1pct": 77.47321042683478,
+            "pair_5pct": 74.34297970251822,
+            "fixed_center": 81.8073867348248,
+            "adaptive_oracle": 158.9890986465977
+          }
+        }
+      ]
+    },
+    {
+      "id": "r20-p1",
+      "nominal_range_m": 0.7,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 8,
+        "robust_single": 8,
+        "robust_pair": [
+          0,
+          9
+        ],
+        "planning_pair_minimum": 76.45595361769172,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 38.078338671553354,
+      "pair_nominal_rate_ratio": 0.6050114024395493,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 142.3233178917924,
+            "robust_single": 142.3233178917924,
+            "pair_0pct": 91.49552576829392,
+            "pair_1pct": 90.58057051061098,
+            "pair_5pct": 86.92074947987922,
+            "fixed_center": 105.33036991835563,
+            "adaptive_oracle": 159.7623762046265
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 55,
+            "robust_single": 55,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 51,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 58.750619633482444,
+            "robust_single": 58.750619633482444,
+            "pair_0pct": 76.10998704160652,
+            "pair_1pct": 75.34888717119046,
+            "pair_5pct": 72.3044876895262,
+            "fixed_center": 64.07517675140014,
+            "adaptive_oracle": 158.31045136322342
+          }
+        }
+      ]
+    },
+    {
+      "id": "r20-p2",
+      "nominal_range_m": 0.7,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 10,
+        "robust_pair": [
+          3,
+          5
+        ],
+        "planning_pair_minimum": 73.53690591422593,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 37.92136372831073,
+      "pair_nominal_rate_ratio": 0.5813759829803452,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 69,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 142.2092250455877,
+            "robust_single": 137.16906212625622,
+            "pair_0pct": 87.92737988682006,
+            "pair_1pct": 87.04810608795185,
+            "pair_5pct": 83.53101089247906,
+            "fixed_center": 40.73439111995281,
+            "adaptive_oracle": 155.97992352171934
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 55,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 41,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 62.37576622310095,
+            "robust_single": 64.73417348523213,
+            "pair_0pct": 77.23376566443932,
+            "pair_1pct": 76.46142800779492,
+            "pair_5pct": 73.37207738121735,
+            "fixed_center": 67.4734263354608,
+            "adaptive_oracle": 159.20466424985415
+          }
+        }
+      ]
+    },
+    {
+      "id": "r20-p3",
+      "nominal_range_m": 0.7,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 8,
+        "robust_single": 8,
+        "robust_pair": [
+          0,
+          9
+        ],
+        "planning_pair_minimum": 76.45595361769149,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 38.07833867155339,
+      "pair_nominal_rate_ratio": 0.6050114024395489,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 141.85434022286876,
+            "robust_single": 141.85434022286876,
+            "pair_0pct": 91.23540854843156,
+            "pair_1pct": 90.32305446294725,
+            "pair_5pct": 86.67363812101,
+            "fixed_center": 98.01389414392344,
+            "adaptive_oracle": 159.05186805392555
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 61,
+            "robust_single": 61,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 49,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 58.81572251744101,
+            "robust_single": 58.81572251744101,
+            "pair_0pct": 76.16600057365252,
+            "pair_1pct": 75.404340567916,
+            "pair_5pct": 72.35770054496989,
+            "fixed_center": 62.740198868969635,
+            "adaptive_oracle": 158.05034866531548
+          }
+        }
+      ]
+    },
+    {
+      "id": "r21-p0",
+      "nominal_range_m": 0.72,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          0,
+          9
+        ],
+        "planning_pair_minimum": 68.17043239076614,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 34.87532536503701,
+      "pair_nominal_rate_ratio": 0.5286308093868128,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 106,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 130.206517090977,
+            "robust_single": 130.206517090977,
+            "pair_0pct": 74.04531190994625,
+            "pair_1pct": 73.30485879084678,
+            "pair_5pct": 70.34304631444894,
+            "fixed_center": 15.0025394816405,
+            "adaptive_oracle": 139.74341307405498
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 58,
+            "robust_single": 58,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 42,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 59.91032044209503,
+            "robust_single": 59.91032044209503,
+            "pair_0pct": 69.28163128150241,
+            "pair_1pct": 68.5888149686874,
+            "pair_5pct": 65.81754971742728,
+            "fixed_center": 66.09983050718056,
+            "adaptive_oracle": 139.67193823470404
+          }
+        }
+      ]
+    },
+    {
+      "id": "r21-p1",
+      "nominal_range_m": 0.72,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 5,
+        "robust_single": 5,
+        "robust_pair": [
+          2,
+          4
+        ],
+        "planning_pair_minimum": 66.88006326119756,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 34.32919219627225,
+      "pair_nominal_rate_ratio": 0.6020361439892287,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 128.94110747010836,
+            "robust_single": 128.94110747010836,
+            "pair_0pct": 81.90156644471367,
+            "pair_1pct": 81.08255078026653,
+            "pair_5pct": 77.80648812247797,
+            "fixed_center": 104.91501860086152,
+            "adaptive_oracle": 139.1073352804564
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 64,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 51.90949601442719,
+            "robust_single": 51.90949601442719,
+            "pair_0pct": 67.84791049880896,
+            "pair_1pct": 67.16943139382086,
+            "pair_5pct": 64.4555149738685,
+            "fixed_center": 45.78534083223071,
+            "adaptive_oracle": 139.51733240314957
+          }
+        }
+      ]
+    },
+    {
+      "id": "r21-p2",
+      "nominal_range_m": 0.72,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 3,
+        "robust_single": 3,
+        "robust_pair": [
+          0,
+          9
+        ],
+        "planning_pair_minimum": 68.17043239076602,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 34.8753253650371,
+      "pair_nominal_rate_ratio": 0.5286308093868114,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 107,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 131.2432543558195,
+            "robust_single": 131.2432543558195,
+            "pair_0pct": 74.05144813449134,
+            "pair_1pct": 73.31093365314642,
+            "pair_5pct": 70.34887572776677,
+            "fixed_center": 16.88911687320364,
+            "adaptive_oracle": 139.56236215852638
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 49,
+            "robust_single": 49,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 39,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 60.550133430523594,
+            "robust_single": 60.550133430523594,
+            "pair_0pct": 69.01322537763514,
+            "pair_1pct": 68.3230931238588,
+            "pair_5pct": 65.56256410875338,
+            "fixed_center": 70.2444060715747,
+            "adaptive_oracle": 139.7471898742374
+          }
+        }
+      ]
+    },
+    {
+      "id": "r21-p3",
+      "nominal_range_m": 0.72,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 5,
+        "robust_single": 5,
+        "robust_pair": [
+          2,
+          4
+        ],
+        "planning_pair_minimum": 66.88006326119783,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 34.329192196272196,
+      "pair_nominal_rate_ratio": 0.60203614398923,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 128.59846574892796,
+            "robust_single": 128.59846574892796,
+            "pair_0pct": 81.7169545824834,
+            "pair_1pct": 80.89978503665856,
+            "pair_5pct": 77.63110685335921,
+            "fixed_center": 105.5745248420268,
+            "adaptive_oracle": 138.64729055931832
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 61,
+            "robust_single": 61,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 58,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 55.22883775773301,
+            "robust_single": 55.22883775773301,
+            "pair_0pct": 68.08608412107078,
+            "pair_1pct": 67.40522327986008,
+            "pair_5pct": 64.68177991501724,
+            "fixed_center": 51.60879979492667,
+            "adaptive_oracle": 139.50995278103971
+          }
+        }
+      ]
+    },
+    {
+      "id": "r22-p0",
+      "nominal_range_m": 0.74,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          3,
+          8
+        ],
+        "planning_pair_minimum": 57.70629600129416,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 30.787438662722295,
+      "pair_nominal_rate_ratio": 0.5825297542289167,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 113.9808382135734,
+            "robust_single": 113.9808382135734,
+            "pair_0pct": 70.83429988201524,
+            "pair_1pct": 70.12595688319507,
+            "pair_5pct": 67.29258488791447,
+            "fixed_center": 8.304645415602911,
+            "adaptive_oracle": 123.86331575673417
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 25,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 48.34519641569183,
+            "robust_single": 48.34519641569183,
+            "pair_0pct": 56.84358559755976,
+            "pair_1pct": 56.27514974158416,
+            "pair_5pct": 54.00140631768177,
+            "fixed_center": 71.11138172108113,
+            "adaptive_oracle": 121.95347892131399
+          }
+        }
+      ]
+    },
+    {
+      "id": "r22-p1",
+      "nominal_range_m": 0.74,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          5,
+          24
+        ],
+        "planning_pair_minimum": 54.27206521312662,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 31.35607131901692,
+      "pair_nominal_rate_ratio": 0.5054483127365191,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 117.56384115988158,
+            "robust_single": 117.56384115988158,
+            "pair_0pct": 63.07405089372905,
+            "pair_1pct": 62.443310384791744,
+            "pair_5pct": 59.920348349042584,
+            "fixed_center": 99.77125398907982,
+            "adaptive_oracle": 121.17340513297543
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 68,
+            "robust_single": 68,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 70,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 45.401233427963504,
+            "robust_single": 45.401233427963504,
+            "pair_0pct": 52.78014560900047,
+            "pair_1pct": 52.25234415291047,
+            "pair_5pct": 50.14113832855045,
+            "fixed_center": 39.10718684383946,
+            "adaptive_oracle": 122.599640830537
+          }
+        }
+      ]
+    },
+    {
+      "id": "r22-p2",
+      "nominal_range_m": 0.74,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 0,
+        "robust_pair": [
+          3,
+          8
+        ],
+        "planning_pair_minimum": 57.706296001293914,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 30.78743866272243,
+      "pair_nominal_rate_ratio": 0.5825297542289142,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 114.57000240559255,
+            "robust_single": 114.57000240559255,
+            "pair_0pct": 71.01026079500744,
+            "pair_1pct": 70.30015818705735,
+            "pair_5pct": 67.45974775525707,
+            "fixed_center": 7.400521555767404,
+            "adaptive_oracle": 123.66299146613618
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 67,
+            "robust_single": 67,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 29,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 46.22329525683323,
+            "robust_single": 46.22329525683323,
+            "pair_0pct": 57.14331161476815,
+            "pair_1pct": 56.571878498620464,
+            "pair_5pct": 54.28614603402974,
+            "fixed_center": 68.09929110589643,
+            "adaptive_oracle": 122.38314177936051
+          }
+        }
+      ]
+    },
+    {
+      "id": "r22-p3",
+      "nominal_range_m": 0.74,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          5,
+          24
+        ],
+        "planning_pair_minimum": 54.27206521312686,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 31.3560713190169,
+      "pair_nominal_rate_ratio": 0.5054483127365195,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 117.48123789582068,
+            "robust_single": 117.48123789582068,
+            "pair_0pct": 63.04580216443509,
+            "pair_1pct": 62.41534414279073,
+            "pair_5pct": 59.893512056213325,
+            "fixed_center": 99.45214857834308,
+            "adaptive_oracle": 121.51882011407025
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 60,
+            "robust_single": 60,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 66,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 48.32927657771314,
+            "robust_single": 48.32927657771314,
+            "pair_0pct": 53.2179524739111,
+            "pair_1pct": 52.68577294917199,
+            "pair_5pct": 50.557054850215536,
+            "fixed_center": 41.621163574716846,
+            "adaptive_oracle": 123.12737242127143
+          }
+        }
+      ]
+    },
+    {
+      "id": "r23-p0",
+      "nominal_range_m": 0.76,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 11,
+        "robust_pair": [
+          0,
+          5
+        ],
+        "planning_pair_minimum": 52.781395595384645,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 27.5525173402375,
+      "pair_nominal_rate_ratio": 0.5308246138159962,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 103.5586064357006,
+            "robust_single": 93.61479616434139,
+            "pair_0pct": 58.55484454077265,
+            "pair_1pct": 57.969296095364925,
+            "pair_5pct": 55.627102313734014,
+            "fixed_center": 7.542570093105393,
+            "adaptive_oracle": 108.38617491672568
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 69,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 26,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 40.70595021543569,
+            "robust_single": 35.68059431759785,
+            "pair_0pct": 53.89841695407626,
+            "pair_1pct": 53.35943278453549,
+            "pair_5pct": 51.20349610637244,
+            "fixed_center": 61.24872493579816,
+            "adaptive_oracle": 107.23338980154656
+          }
+        }
+      ]
+    },
+    {
+      "id": "r23-p1",
+      "nominal_range_m": 0.76,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 6,
+        "robust_pair": [
+          2,
+          7
+        ],
+        "planning_pair_minimum": 52.22469922274869,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 26.431905008860195,
+      "pair_nominal_rate_ratio": 0.5452095069369554,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 99.02830984749227,
+            "robust_single": 99.02830984749227,
+            "pair_0pct": 57.74828223250175,
+            "pair_1pct": 57.17079941017674,
+            "pair_5pct": 54.86086812087667,
+            "fixed_center": 87.32721041817284,
+            "adaptive_oracle": 105.96468557892514
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 62,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 64,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 40.20040313796011,
+            "robust_single": 40.20040313796011,
+            "pair_0pct": 52.896855458490336,
+            "pair_1pct": 52.36788690390543,
+            "pair_5pct": 50.252012685565816,
+            "fixed_center": 36.067482312989455,
+            "adaptive_oracle": 107.82408397125823
+          }
+        }
+      ]
+    },
+    {
+      "id": "r23-p2",
+      "nominal_range_m": 0.76,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 1,
+        "robust_single": 11,
+        "robust_pair": [
+          0,
+          5
+        ],
+        "planning_pair_minimum": 52.781395595384716,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 27.552517340237415,
+      "pair_nominal_rate_ratio": 0.5308246138159981,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 128,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 103.32094205541071,
+            "robust_single": 93.99201536926549,
+            "pair_0pct": 58.62229335619715,
+            "pair_1pct": 58.03607042263517,
+            "pair_5pct": 55.69117868838728,
+            "fixed_center": 6.878627789303301,
+            "adaptive_oracle": 107.99474588613359
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 57,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 37,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 45.714295676737784,
+            "robust_single": 41.81793261308706,
+            "pair_0pct": 54.44984667495008,
+            "pair_1pct": 53.90534820820058,
+            "pair_5pct": 51.72735434120258,
+            "fixed_center": 54.713211032034565,
+            "adaptive_oracle": 106.85325391196855
+          }
+        }
+      ]
+    },
+    {
+      "id": "r23-p3",
+      "nominal_range_m": 0.76,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 6,
+        "robust_single": 6,
+        "robust_pair": [
+          2,
+          7
+        ],
+        "planning_pair_minimum": 52.2246992227486,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 26.431905008860166,
+      "pair_nominal_rate_ratio": 0.5452095069369559,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 99.19777029746405,
+            "robust_single": 99.19777029746405,
+            "pair_0pct": 57.65781799544456,
+            "pair_1pct": 57.081239815490115,
+            "pair_5pct": 54.77492709567234,
+            "fixed_center": 89.51018581764001,
+            "adaptive_oracle": 105.51046069964022
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 57,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 45.87893164393277,
+            "robust_single": 45.87893164393277,
+            "pair_0pct": 53.26172004034441,
+            "pair_1pct": 52.729102839940964,
+            "pair_5pct": 50.59863403832719,
+            "fixed_center": 40.8129046006968,
+            "adaptive_oracle": 107.23377456373375
+          }
+        }
+      ]
+    },
+    {
+      "id": "r24-p0",
+      "nominal_range_m": 0.78,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 8,
+        "robust_single": 8,
+        "robust_pair": [
+          2,
+          7
+        ],
+        "planning_pair_minimum": 46.65015069692388,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 22.793001268054958,
+      "pair_nominal_rate_ratio": 0.5446300031225322,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 97,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 84.97099328077803,
+            "robust_single": 84.97099328077803,
+            "pair_0pct": 49.8783507088833,
+            "pair_1pct": 49.37956720179446,
+            "pair_5pct": 47.384433173439135,
+            "fixed_center": 13.70519297264257,
+            "adaptive_oracle": 94.51840878188358
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 53,
+            "robust_single": 53,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 30,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 35.965055380563086,
+            "robust_single": 35.965055380563086,
+            "pair_0pct": 47.166328164257884,
+            "pair_1pct": 46.6946648826153,
+            "pair_5pct": 44.80801175604499,
+            "fixed_center": 49.39192075830159,
+            "adaptive_oracle": 94.90818175036833
+          }
+        }
+      ]
+    },
+    {
+      "id": "r24-p1",
+      "nominal_range_m": 0.78,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 13,
+        "robust_pair": [
+          0,
+          5
+        ],
+        "planning_pair_minimum": 47.90208765307115,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 24.307743845978884,
+      "pair_nominal_rate_ratio": 0.5167312292669927,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 91.61331771081015,
+            "robust_single": 80.56749770054019,
+            "pair_0pct": 50.503621718101,
+            "pair_1pct": 49.99858550092,
+            "pair_5pct": 47.978440632195955,
+            "fixed_center": 70.24671643755619,
+            "adaptive_oracle": 96.56910318736641
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 47,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 41.22664729174916,
+            "robust_single": 36.599568966184506,
+            "pair_0pct": 48.420687967982104,
+            "pair_1pct": 47.93648108830229,
+            "pair_5pct": 45.999653569583,
+            "fixed_center": 37.93724882570847,
+            "adaptive_oracle": 95.31077886716386
+          }
+        }
+      ]
+    },
+    {
+      "id": "r24-p2",
+      "nominal_range_m": 0.78,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 8,
+        "robust_single": 8,
+        "robust_pair": [
+          2,
+          7
+        ],
+        "planning_pair_minimum": 46.65015069692381,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 22.793001268054994,
+      "pair_nominal_rate_ratio": 0.5446300031225316,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 98,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 85.0333595493451,
+            "robust_single": 85.0333595493451,
+            "pair_0pct": 49.84791213930089,
+            "pair_1pct": 49.34943301790788,
+            "pair_5pct": 47.35551653233584,
+            "fixed_center": 12.272304463665487,
+            "adaptive_oracle": 94.69467720940584
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 27,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 33.302895216230645,
+            "robust_single": 33.302895216230645,
+            "pair_0pct": 46.865837696233626,
+            "pair_1pct": 46.39717931927129,
+            "pair_5pct": 44.52254581142195,
+            "fixed_center": 52.746496589053294,
+            "adaptive_oracle": 95.02022502628515
+          }
+        }
+      ]
+    },
+    {
+      "id": "r24-p3",
+      "nominal_range_m": 0.78,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 0,
+        "robust_single": 13,
+        "robust_pair": [
+          0,
+          5
+        ],
+        "planning_pair_minimum": 47.90208765307119,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 24.307743845978784,
+      "pair_nominal_rate_ratio": 0.516731229266995,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 90.55468264545125,
+            "robust_single": 81.24532290807784,
+            "pair_0pct": 50.637864496169435,
+            "pair_1pct": 50.131485851207735,
+            "pair_5pct": 48.10597127136096,
+            "fixed_center": 72.95027570225199,
+            "adaptive_oracle": 96.617631362389
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 53,
+            "robust_single": 63,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 60,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 38.7644397938151,
+            "robust_single": 33.665750468512215,
+            "pair_0pct": 48.24623180646638,
+            "pair_1pct": 47.76376948840172,
+            "pair_5pct": 45.83392021614306,
+            "fixed_center": 35.34215828880059,
+            "adaptive_oracle": 94.83774521552138
+          }
+        }
+      ]
+    },
+    {
+      "id": "r25-p0",
+      "nominal_range_m": 0.8,
+      "phase_rad": 0.0,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          2,
+          10
+        ],
+        "planning_pair_minimum": 39.81817116250828,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 21.617263243190518,
+      "pair_nominal_rate_ratio": 0.4992091228574765,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 65,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 81.23398573690957,
+            "robust_single": 81.23398573690957,
+            "pair_0pct": 43.53323983987628,
+            "pair_1pct": 43.09790744147752,
+            "pair_5pct": 41.35657784788247,
+            "fixed_center": 22.273721621977433,
+            "adaptive_oracle": 83.16561845801387
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 56,
+            "robust_single": 56,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 34,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 36.13727447081124,
+            "robust_single": 36.13727447081124,
+            "pair_0pct": 41.33289303209463,
+            "pair_1pct": 40.91956410177367,
+            "pair_5pct": 39.266248380489884,
+            "fixed_center": 41.59917323209861,
+            "adaptive_oracle": 83.62030615990685
+          }
+        }
+      ]
+    },
+    {
+      "id": "r25-p1",
+      "nominal_range_m": 0.8,
+      "phase_rad": 1.5707963267948966,
+      "selection": {
+        "nominal": 7,
+        "robust_single": 10,
+        "robust_pair": [
+          0,
+          8
+        ],
+        "planning_pair_minimum": 42.26692026685766,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 20.2390087017049,
+      "pair_nominal_rate_ratio": 0.5519680455523925,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 75.8675618261003,
+            "robust_single": 74.00448063350348,
+            "pair_0pct": 44.87188642831441,
+            "pair_1pct": 44.423167564031274,
+            "pair_5pct": 42.62829210689869,
+            "fixed_center": 54.125584483032135,
+            "adaptive_oracle": 83.87288673775225
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 64,
+            "robust_single": 64,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 48,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 31.317955837637655,
+            "robust_single": 30.503926825797627,
+            "pair_0pct": 41.84605083134532,
+            "pair_1pct": 41.427590323031865,
+            "pair_5pct": 39.75374828977806,
+            "fixed_center": 33.38369824564002,
+            "adaptive_oracle": 82.67108934579053
+          }
+        }
+      ]
+    },
+    {
+      "id": "r25-p2",
+      "nominal_range_m": 0.8,
+      "phase_rad": 3.141592653589793,
+      "selection": {
+        "nominal": 2,
+        "robust_single": 2,
+        "robust_pair": [
+          2,
+          10
+        ],
+        "planning_pair_minimum": 39.81817116250825,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 21.617263243190543,
+      "pair_nominal_rate_ratio": 0.49920912285747554,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 66,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 81.47917848480398,
+            "robust_single": 81.47917848480398,
+            "pair_0pct": 43.454710201360456,
+            "pair_1pct": 43.020163099346846,
+            "pair_5pct": 41.28197469129243,
+            "fixed_center": 20.889085716122924,
+            "adaptive_oracle": 83.07263396340412
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 59,
+            "robust_single": 59,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 33,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 34.56039862192365,
+            "robust_single": 34.56039862192365,
+            "pair_0pct": 41.3335360762366,
+            "pair_1pct": 40.92020071547423,
+            "pair_5pct": 39.26685927242477,
+            "fixed_center": 43.4100319947915,
+            "adaptive_oracle": 83.25369902342194
+          }
+        }
+      ]
+    },
+    {
+      "id": "r25-p3",
+      "nominal_range_m": 0.8,
+      "phase_rad": 4.71238898038469,
+      "selection": {
+        "nominal": 7,
+        "robust_single": 10,
+        "robust_pair": [
+          0,
+          8
+        ],
+        "planning_pair_minimum": 42.26692026685761,
+        "fixed_center": 16
+      },
+      "relative_target_bps": 20.23900870170484,
+      "pair_nominal_rate_ratio": 0.551968045552394,
+      "evaluations": [
+        {
+          "radius_m": 0.001,
+          "outages": {
+            "nominal": 0,
+            "robust_single": 0,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 0,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 76.69824951026177,
+            "robust_single": 73.31409758482313,
+            "pair_0pct": 44.89977989067003,
+            "pair_1pct": 44.45078209176333,
+            "pair_5pct": 42.654790896136525,
+            "fixed_center": 51.22490975873339,
+            "adaptive_oracle": 83.7106711820304
+          }
+        },
+        {
+          "radius_m": 0.005,
+          "outages": {
+            "nominal": 62,
+            "robust_single": 57,
+            "pair_0pct": 0,
+            "pair_1pct": 0,
+            "pair_5pct": 0,
+            "fixed_center": 43,
+            "adaptive_oracle": 0
+          },
+          "mean_rate_bound_bps": {
+            "nominal": 30.386191354200687,
+            "robust_single": 31.5642640982958,
+            "pair_0pct": 41.89984090835987,
+            "pair_1pct": 41.48084249927627,
+            "pair_5pct": 39.804848862941874,
+            "fixed_center": 37.45792521554662,
+            "adaptive_oracle": 83.70221539639996
+          }
+        }
+      ]
+    }
+  ],
+  "capacity_reconstruction": {
+    "sweep_rows": 1000,
+    "axes_max_abs_difference_bps": 2.9103830456733704e-11,
+    "ber_max_abs_difference": 1.1102230246251565e-16,
+    "rate_max_abs_difference_bps": 0.2145449885774724,
+    "asymptotic_rate_bound_bps": 14426.950408889634
+  },
+  "scope": "Released measurement/curve reconstruction plus authored ideal-channel sensitivity. No new RF measurement, polar decoding, observed goodput, switching energy, interference robustness or population inference."
+}

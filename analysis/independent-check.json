@@ -1,0 +1,413 @@
+{
+  "passed": true,
+  "source_files_unchanged": 146,
+  "source_measurement_rows_checked": 501,
+  "slope_independent": -1.9881490501460732,
+  "capacity_checks": [
+    {
+      "index": 0,
+      "absolute_difference_bits_per_use": 0.0
+    },
+    {
+      "index": 10,
+      "absolute_difference_bits_per_use": 1.874507216115262e-10
+    },
+    {
+      "index": 20,
+      "absolute_difference_bits_per_use": 3.5530467457078885e-12
+    },
+    {
+      "index": 30,
+      "absolute_difference_bits_per_use": 5.1736392947532295e-14
+    },
+    {
+      "index": 40,
+      "absolute_difference_bits_per_use": 2.4424906541753444e-15
+    },
+    {
+      "index": 50,
+      "absolute_difference_bits_per_use": 2.886579864025407e-15
+    },
+    {
+      "index": 60,
+      "absolute_difference_bits_per_use": 2.9976021664879227e-15
+    },
+    {
+      "index": 70,
+      "absolute_difference_bits_per_use": 3.219646771412954e-15
+    },
+    {
+      "index": 80,
+      "absolute_difference_bits_per_use": 3.552713678800501e-15
+    },
+    {
+      "index": 90,
+      "absolute_difference_bits_per_use": 3.552713678800501e-15
+    },
+    {
+      "index": 100,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-15
+    },
+    {
+      "index": 111,
+      "absolute_difference_bits_per_use": 3.1086244689504383e-15
+    },
+    {
+      "index": 121,
+      "absolute_difference_bits_per_use": 3.219646771412954e-15
+    },
+    {
+      "index": 131,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-15
+    },
+    {
+      "index": 141,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-15
+    },
+    {
+      "index": 151,
+      "absolute_difference_bits_per_use": 2.886579864025407e-15
+    },
+    {
+      "index": 161,
+      "absolute_difference_bits_per_use": 2.886579864025407e-15
+    },
+    {
+      "index": 171,
+      "absolute_difference_bits_per_use": 2.9976021664879227e-15
+    },
+    {
+      "index": 181,
+      "absolute_difference_bits_per_use": 2.4424906541753444e-15
+    },
+    {
+      "index": 191,
+      "absolute_difference_bits_per_use": 2.55351295663786e-15
+    },
+    {
+      "index": 201,
+      "absolute_difference_bits_per_use": 2.220446049250313e-15
+    },
+    {
+      "index": 211,
+      "absolute_difference_bits_per_use": 2.220446049250313e-15
+    },
+    {
+      "index": 222,
+      "absolute_difference_bits_per_use": 1.887379141862766e-15
+    },
+    {
+      "index": 232,
+      "absolute_difference_bits_per_use": 2.1094237467877974e-15
+    },
+    {
+      "index": 242,
+      "absolute_difference_bits_per_use": 1.887379141862766e-15
+    },
+    {
+      "index": 252,
+      "absolute_difference_bits_per_use": 1.7763568394002505e-15
+    },
+    {
+      "index": 262,
+      "absolute_difference_bits_per_use": 1.9984014443252818e-15
+    },
+    {
+      "index": 272,
+      "absolute_difference_bits_per_use": 1.7763568394002505e-15
+    },
+    {
+      "index": 282,
+      "absolute_difference_bits_per_use": 1.7763568394002505e-15
+    },
+    {
+      "index": 292,
+      "absolute_difference_bits_per_use": 1.7763568394002505e-15
+    },
+    {
+      "index": 302,
+      "absolute_difference_bits_per_use": 1.5543122344752192e-15
+    },
+    {
+      "index": 312,
+      "absolute_difference_bits_per_use": 1.4432899320127035e-15
+    },
+    {
+      "index": 322,
+      "absolute_difference_bits_per_use": 1.4432899320127035e-15
+    },
+    {
+      "index": 333,
+      "absolute_difference_bits_per_use": 1.5543122344752192e-15
+    },
+    {
+      "index": 343,
+      "absolute_difference_bits_per_use": 1.4432899320127035e-15
+    },
+    {
+      "index": 353,
+      "absolute_difference_bits_per_use": 1.3322676295501878e-15
+    },
+    {
+      "index": 363,
+      "absolute_difference_bits_per_use": 1.2212453270876722e-15
+    },
+    {
+      "index": 373,
+      "absolute_difference_bits_per_use": 1.2212453270876722e-15
+    },
+    {
+      "index": 383,
+      "absolute_difference_bits_per_use": 1.4432899320127035e-15
+    },
+    {
+      "index": 393,
+      "absolute_difference_bits_per_use": 8.881784197001252e-16
+    },
+    {
+      "index": 403,
+      "absolute_difference_bits_per_use": 1.2212453270876722e-15
+    },
+    {
+      "index": 413,
+      "absolute_difference_bits_per_use": 1.2212453270876722e-15
+    },
+    {
+      "index": 423,
+      "absolute_difference_bits_per_use": 1.3322676295501878e-15
+    },
+    {
+      "index": 433,
+      "absolute_difference_bits_per_use": 9.992007221626409e-16
+    },
+    {
+      "index": 444,
+      "absolute_difference_bits_per_use": 9.992007221626409e-16
+    },
+    {
+      "index": 454,
+      "absolute_difference_bits_per_use": 8.881784197001252e-16
+    },
+    {
+      "index": 464,
+      "absolute_difference_bits_per_use": 9.992007221626409e-16
+    },
+    {
+      "index": 474,
+      "absolute_difference_bits_per_use": 8.881784197001252e-16
+    },
+    {
+      "index": 484,
+      "absolute_difference_bits_per_use": 6.661338147750939e-16
+    },
+    {
+      "index": 494,
+      "absolute_difference_bits_per_use": 7.771561172376096e-16
+    },
+    {
+      "index": 504,
+      "absolute_difference_bits_per_use": 8.881784197001252e-16
+    },
+    {
+      "index": 514,
+      "absolute_difference_bits_per_use": 8.881784197001252e-16
+    },
+    {
+      "index": 524,
+      "absolute_difference_bits_per_use": 7.771561172376096e-16
+    },
+    {
+      "index": 534,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-15
+    },
+    {
+      "index": 544,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 555,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 565,
+      "absolute_difference_bits_per_use": 7.771561172376096e-16
+    },
+    {
+      "index": 575,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 585,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 595,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 605,
+      "absolute_difference_bits_per_use": 6.661338147750939e-16
+    },
+    {
+      "index": 615,
+      "absolute_difference_bits_per_use": 7.771561172376096e-16
+    },
+    {
+      "index": 625,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 635,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 645,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 655,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 666,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 676,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 686,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 696,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 706,
+      "absolute_difference_bits_per_use": 5.551115123125783e-16
+    },
+    {
+      "index": 716,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 726,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 736,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 746,
+      "absolute_difference_bits_per_use": 6.661338147750939e-16
+    },
+    {
+      "index": 756,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-16
+    },
+    {
+      "index": 766,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-16
+    },
+    {
+      "index": 777,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-16
+    },
+    {
+      "index": 787,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 797,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 807,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 817,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 827,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 837,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 847,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 857,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 867,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-16
+    },
+    {
+      "index": 877,
+      "absolute_difference_bits_per_use": 3.3306690738754696e-16
+    },
+    {
+      "index": 888,
+      "absolute_difference_bits_per_use": 0.0
+    },
+    {
+      "index": 898,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 908,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 918,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 928,
+      "absolute_difference_bits_per_use": 0.0
+    },
+    {
+      "index": 938,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 948,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 958,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    },
+    {
+      "index": 968,
+      "absolute_difference_bits_per_use": 4.440892098500626e-16
+    },
+    {
+      "index": 978,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 988,
+      "absolute_difference_bits_per_use": 1.1102230246251565e-16
+    },
+    {
+      "index": 999,
+      "absolute_difference_bits_per_use": 2.220446049250313e-16
+    }
+  ],
+  "independent_frequency_predictions": 940368,
+  "largest_rate_difference_bps": 1.3505996321327984e-10,
+  "policy_scenarios_checked": 104,
+  "smallest_pair_primary_margin_above_target_bps": 11.623323764895545,
+  "scope": "Independent scalar complex-phasor implementation of same declared model, planning enumeration, source-calibration arithmetic and256-nodeGaussian quadrature. Not independent RF measurements, physical model validation or a formal bound."
+}

@@ -1,0 +1,23 @@
+{
+  "purpose": "Freeze original protocol,inputs,firstoutcomes,analysis and independent checks before application work. Upstream146files protected by nested manifest.",
+  "files": {
+    "PROTOCOL.md": "b47d326496b9a2f7a8268060cb4e8cfb0af5f13c597a3a2425230adfa73400a5",
+    "analysis/first-analysis.json": "4da94ef36016a277de51d0a36be61ba84f50e70e509ffd3dd6baadac3ef6b4df",
+    "analysis/first-analysis.log": "05b67fcd9352997a53aa9f1499f771aa1c2090daeb779c057375bfd3d498710d",
+    "analysis/independent-check.json": "4ff59b42805a9d8d7b18a70569aed8f6a81d4267faf3be79538b629701741f97",
+    "analysis/independent-first.log": "73bc9e3c0de2e4ce12656c12ce40884dad76e84a67500157d4e2b09146d31b34",
+    "cohort.json": "067da572cfc64f6440089183d7bfa48b0866901df22f3415d87761280910350f",
+    "results/capacity.json": "3afb5a5a60b68a03a9ca592ad39916e4292f95fb4d11c3ed1fb4577e56b4294b",
+    "results/execution.json": "085091535c5acc8587a3619d3495d84db1242281425f3f915e183914dac11756",
+    "results/measurement-replay.json": "020b90de8be4d8d94ce4ddcd067a16a9dca06a76f78cbde5f121d3f3faa7525a",
+    "results/scenarios.jsonl": "f04c8bd5383dd32f1fd9dd8c698549e7caca7a1c7aedf535de95bf7632f962b2",
+    "results/terminal.json": "4274900a9b8c9337a0029d57b11d0f9ae13af3075cb06fb8bf45074604e6f022",
+    "scripts/analyze.py": "b2eb1f2f5d48c89b64e8fc28894c1d1bac6e96f91d91ae0dd0d09efeae62d888",
+    "scripts/build_cohort.py": "32be45cf6b3e34960ea74180504c71fb5d1c2a6daf853f0f472e28078ad73dcd",
+    "scripts/check_independent.py": "f5d5cdda12798a3b8924b836e051a4b9605bd4aca484ac3526dd30fb30a8cd8f",
+    "scripts/inspect_inputs.py": "db8f6ab762a09164835e66b7589502c9d92f585f6271efdc188de185b424ea18",
+    "scripts/model.py": "1408dbc8d95de699ec767b87e9012662e75a991c3b070e2f02ab4f660af355d8",
+    "scripts/run_study.py": "b74f1af5e70184ec5dd71d5ee81800e472291c88546fe2137c1570446dd12bd8",
+    "sources/upstream-manifest.json": "4643e3b645689d3691caa4d18d1cb1da86ee2753932ebf6a90cb3709c6ba8fe9"
+  }
+}

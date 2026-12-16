@@ -1,0 +1,7 @@
+# Source attribution
+
+This independent study adapts the released measurement/calibration code and data of Geneva Ecola, Jida Zhang, Joseph M. Kahn and Zerina Kapetanovic, First-Principles Channel Model and Capacity-Achieving Transmission Scheme in Thermal Noise Backscatter Links, PNAS2026, DOI10.1073/pnas.2606732123.
+
+Pinned original source: https://github.com/S4-Lab/first-principles-thermal-noise-backscatter/tree/be3ca1d50a81a0039fb7de71505d391b749d60d0 . The eleven selected files under reference/ are unmodified, with hashes in REFERENCE_FILES.json. Original source code is MIT; the original copyright and permission notice are in reference/LICENSE. Released datasets are CC BY4.0 unless otherwise noted, as stated by the original reference/README.md. The processed measurement arrays in cohort/results/site are adaptations of those datasets. Changes are the independent calibration reconstruction, numerical capacity port, authored frequency-selection study, projections and review interface. Original source data and their interpretation are not relabeled as new measurements.
+
+CC BY4.0 terms: https://creativecommons.org/licenses/by/4.0/ . No paper PDFs, original author figures, unaudited third-party polar decoder or hardware firmware are bundled. Installed NumPy/SciPy dependencies retain their own licenses. The optional page-editing controls reuse the local UI toolkit; there are no bundled external fonts, logos or decorative assets. No author affiliation or endorsement is implied.

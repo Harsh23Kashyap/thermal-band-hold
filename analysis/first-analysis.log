@@ -1,0 +1,100 @@
+{
+  "primary": "Pair with1percentretuningoverhead minus nominal-single proxy-outage fraction,\u00b15mm,service target25percent of nominal best rate bound. Fixed model census, not measured goodput.",
+  "scenario_count": 104,
+  "evaluation_points": 26624,
+  "measurement_replay": {
+    "retained": 497,
+    "all_points": 501,
+    "loglog_slope_on_original_mask": -1.9881490501460604,
+    "released_comparison": {
+      "range_max_abs_difference_mm": 0.0,
+      "matched_dBm_per_Hz_max_abs_difference": 0.0,
+      "lna_dBm_per_Hz_max_abs_difference": 0.0
+    }
+  },
+  "nominal_tradeoff": {
+    "pair_1pct_mean_fraction_of_nominal_best": 0.5401753306092173,
+    "minimum_fraction": 0.49546713221325717,
+    "maximum_fraction": 0.665303478319985
+  },
+  "capacity_reconstruction": {
+    "sweep_rows": 1000,
+    "axes_max_abs_difference_bps": 2.9103830456733704e-11,
+    "ber_max_abs_difference": 1.1102230246251565e-16,
+    "rate_max_abs_difference_bps": 0.2145449885774724,
+    "asymptotic_rate_bound_bps": 14426.950408889634
+  },
+  "scope": "Released measurement/curve reconstruction plus authored ideal-channel sensitivity. No new RF measurement, polar decoding, observed goodput, switching energy, interference robustness or population inference."
+}
+{
+  "policies": {
+    "nominal": {
+      "points": 13312,
+      "outages": 6106,
+      "outage_fraction": 0.4586838942307692,
+      "mean_rate_bound_bps": 488.8692901754906
+    },
+    "robust_single": {
+      "points": 13312,
+      "outages": 6194,
+      "outage_fraction": 0.46529447115384615,
+      "mean_rate_bound_bps": 468.3747811725552
+    },
+    "pair_0pct": {
+      "points": 13312,
+      "outages": 0,
+      "outage_fraction": 0.0,
+      "mean_rate_bound_bps": 590.3737211518933
+    },
+    "pair_1pct": {
+      "points": 13312,
+      "outages": 0,
+      "outage_fraction": 0.0,
+      "mean_rate_bound_bps": 584.4699839403745
+    },
+    "pair_5pct": {
+      "points": 13312,
+      "outages": 0,
+      "outage_fraction": 0.0,
+      "mean_rate_bound_bps": 560.8550350942986
+    },
+    "fixed_center": {
+      "points": 13312,
+      "outages": 4771,
+      "outage_fraction": 0.3583984375,
+      "mean_rate_bound_bps": 526.3370628466203
+    },
+    "adaptive_oracle": {
+      "points": 13312,
+      "outages": 0,
+      "outage_fraction": 0.0,
+      "mean_rate_bound_bps": 1194.420633290723
+    }
+  },
+  "pair_1pct_comparisons": {
+    "nominal": {
+      "candidate_minus_baseline_outage_fraction": -0.4586838942307692,
+      "fixes": 6106,
+      "regressions": 0,
+      "ties": 7206
+    },
+    "robust_single": {
+      "candidate_minus_baseline_outage_fraction": -0.46529447115384615,
+      "fixes": 6194,
+      "regressions": 0,
+      "ties": 7118
+    },
+    "fixed_center": {
+      "candidate_minus_baseline_outage_fraction": -0.3583984375,
+      "fixes": 4771,
+      "regressions": 0,
+      "ties": 8541
+    },
+    "adaptive_oracle": {
+      "candidate_minus_baseline_outage_fraction": 0.0,
+      "fixes": 0,
+      "regressions": 0,
+      "ties": 13312
+    }
+  }
+}

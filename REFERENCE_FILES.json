@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/S4-Lab/first-principles-thermal-noise-backscatter",
+  "commit": "be3ca1d50a81a0039fb7de71505d391b749d60d0",
+  "files": {
+    "README.md": "6eb17b8dda487d081107e8ed1fcce75d97d215565a011835d7e77445eeb4131d",
+    "LICENSE": "714e1971bebdcf1ab8c648b5e28d14763c31966dfc4b434e4571d14f78813415",
+    "make_figure2cd.py": "660896d0a508843c5f5fa1377074db4f354ffe47c9b72b15fd6bb4fd589525bc",
+    "make_figure4.m": "f7480ea9dd6fe7671b69aee28b01136a235ebfd5ca35f825cfa97ccf44fafd2d",
+    "make_figure5c.m": "08eccfdd06818e42272cc79200edfa695575575b667d8ddf80c300ca5cf8cd9c",
+    "utils/compute_capacity.m": "460493a7b140051d07bb4f9bb67cb940305e2e170e8727b230290ddecf061478",
+    "utils/integrand.m": "48b21d613f96abcf3f74975f10d2b054aadb1ac1b3c2990c6186c8938e2f9734",
+    "rawmeasurements/rawFig2cd.npy": "338901ab1a889b62f747be3ab133e99b29e4c6280636333943d253efbf56ca84",
+    "data/Figure2/Fig2cd.npy": "e3186ebc0ac9d00cf28eb6a474aace3f06a1e0e8d968ec13fd2adb33eeca06b6",
+    "data/Figure4/Fig4d.mat": "381690c3215620cb7c9dfd865e125e3aa4986ffa1f6b38c069390e0fc0baee43",
+    "data/Figure4/Fig4e.mat": "5bec626874d94b2f9eaefe47dfe2482e699f154e1cf8c40f3eabe085a3bc05fe"
+  },
+  "scope": "Selected unmodified MIT code and CC BY4.0 datasets; third-party polar decoder not bundled."
+}

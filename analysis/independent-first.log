@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_files_unchanged": 146,
+  "source_measurement_rows_checked": 501,
+  "slope_independent": -1.9881490501460732,
+  "independent_frequency_predictions": 940368,
+  "largest_rate_difference_bps": 1.3505996321327984e-10,
+  "policy_scenarios_checked": 104,
+  "smallest_pair_primary_margin_above_target_bps": 11.623323764895545,
+  "scope": "Independent scalar complex-phasor implementation of same declared model, planning enumeration, source-calibration arithmetic and256-nodeGaussian quadrature. Not independent RF measurements, physical model validation or a formal bound."
+}
