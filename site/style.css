@@ -15,3 +15,7 @@
     display: none !important;
   }
 }
+
+.page:has(#desk[hidden]):has(#load-error[hidden]) > :is(section:not(.opening):not(#desk), footer) {
+  visibility: hidden;
+}
